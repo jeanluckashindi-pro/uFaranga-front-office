@@ -88,7 +88,7 @@ const Changelog = () => {
       case 'feature':
         return <Plus className="w-4 h-4 text-secondary" />;
       case 'improvement':
-        return <Zap className="w-4 h-4 text-primary" />;
+        return <Zap className="w-4 h-4 text-white" />;
       case 'fix':
         return <Bug className="w-4 h-4 text-yellow-500" />;
       case 'security':
@@ -136,8 +136,8 @@ const Changelog = () => {
       <section className="py-20 bg-gradient-to-b from-primary/10 to-black">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <div className="inline-flex items-center gap-2 bg-primary/20 text-primary px-4 py-2 rounded-full mb-6">
-              <Sparkles className="w-5 h-5" />
+            <div className="inline-flex items-center gap-2 bg-secondary text-black px-4 py-2 rounded-full mb-6">
+              <Sparkles className="w-5 h-5 text-black" />
               <span className="font-semibold">Mises à jour</span>
             </div>
             <h1 className="text-5xl lg:text-6xl font-anton uppercase mb-6">
@@ -194,7 +194,7 @@ const Changelog = () => {
                               v{release.version}
                             </span>
                             <span className="text-sm text-gray-500 flex items-center gap-1">
-                              <Calendar className="w-4 h-4" />
+                              <Calendar className="w-5 h-5 text-black" />
                               {new Date(release.date).toLocaleDateString('fr-FR', { 
                                 day: 'numeric', 
                                 month: 'long', 

@@ -132,7 +132,7 @@ const POS = () => {
       <div className="container mx-auto px-4 py-12 relative z-10">
         {/* Hero */}
         <div className="max-w-5xl mx-auto text-center mb-20">
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-secondary/10 border border-secondary/20 mb-6">
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-secondary mb-6">
             <Store className="w-4 h-4 text-secondary" />
             <span className="text-sm font-medium text-secondary">Point de Vente</span>
           </div>
@@ -149,7 +149,7 @@ const POS = () => {
             </GradientButton>
             <button
               onClick={() => setShowSaleDemo(!showSaleDemo)}
-              className="px-8 py-4 rounded-xl border border-white/10 bg-white/5 hover:bg-white/10 text-white font-bold transition-colors flex items-center justify-center gap-2"
+              className="px-8 py-4 rounded-xl border border-white/10 bg-white/5 hover:bg-white/10 text-black font-bold transition-colors flex items-center justify-center gap-2"
             >
               <ShoppingCart className="w-5 h-5" /> Essayer la démo
             </button>

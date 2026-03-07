@@ -151,8 +151,8 @@ const Impact = () => {
       <section className="py-20 bg-gradient-to-b from-primary/10 to-black">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <div className="inline-flex items-center gap-2 bg-secondary/20 text-secondary px-4 py-2 rounded-full mb-6">
-              <Heart className="w-5 h-5" />
+            <div className="inline-flex items-center gap-2 bg-secondary text-black px-4 py-2 rounded-full mb-6">
+              <Heart className="w-5 h-5 text-black" />
               <span className="font-semibold">Notre Impact Social</span>
             </div>
             <h1 className="text-5xl lg:text-6xl font-anton uppercase mb-6">
@@ -168,7 +168,7 @@ const Impact = () => {
             {stats.map((stat, idx) => (
               <div key={idx} className="border border-gray-800 rounded-xl p-6 text-center hover:border-primary/50 transition-colors">
                 <stat.icon className={`w-10 h-10 ${stat.color} mx-auto mb-3`} />
-                <div className="text-3xl font-anton text-white mb-1">{stat.value}</div>
+                <div className="text-3xl font-anton text-black mb-1">{stat.value}</div>
                 <div className="text-sm text-gray-400">{stat.label}</div>
               </div>
             ))}
@@ -249,7 +249,7 @@ const Impact = () => {
               <div key={idx} className="border border-gray-800 rounded-xl p-6 hover:border-primary/50 transition-colors">
                 <div className="flex items-start gap-4 mb-4">
                   <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0">
-                    <initiative.icon className="w-6 h-6 text-primary" />
+                    <initiative.icon className="w-6 h-6 text-white" />
                   </div>
                   <div className="flex-1">
                     <div className="flex items-center justify-between mb-2">
@@ -303,7 +303,7 @@ const Impact = () => {
                 {timeline.map((item, idx) => (
                   <div key={idx} className="relative flex items-start gap-6">
                     <div className="w-16 h-16 rounded-full bg-gradient-to-br from-primary to-secondary flex items-center justify-center flex-shrink-0 relative z-10">
-                      <item.icon className="w-8 h-8 text-white" />
+                      <item.icon className="w-8 h-8 text-black" />
                     </div>
                     <div className="flex-1 border border-gray-800 rounded-xl p-6 hover:border-primary/50 transition-colors">
                       <div className="text-2xl font-anton text-primary mb-2">{item.year}</div>
@@ -348,7 +348,7 @@ const Impact = () => {
             </p>
             <button className="bg-white text-black px-8 py-4 rounded-lg font-semibold hover:bg-gray-200 transition-colors inline-flex items-center gap-2">
               Créer un compte gratuit
-              <ArrowRight className="w-5 h-5" />
+              <ArrowRight className="w-5 h-5 text-black" />
             </button>
           </div>
         </div>

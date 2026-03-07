@@ -148,8 +148,8 @@ app.post('/webhooks/ufaranga', (req, res) => {
       <section className="py-20 bg-gradient-to-b from-primary/10 to-black">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <div className="inline-flex items-center gap-2 bg-primary/20 text-primary px-4 py-2 rounded-full mb-6">
-              <Code className="w-5 h-5" />
+            <div className="inline-flex items-center gap-2 bg-secondary text-black px-4 py-2 rounded-full mb-6">
+              <Code className="w-5 h-5 text-black" />
               <span className="font-semibold">API & Intégrations</span>
             </div>
             <h1 className="text-5xl lg:text-6xl font-anton uppercase mb-6">
@@ -163,7 +163,7 @@ app.post('/webhooks/ufaranga', (req, res) => {
                 href="/developpeurs/inscription"
                 className="bg-white text-black px-8 py-4 rounded-lg font-semibold hover:bg-gray-200 transition-colors inline-flex items-center justify-center gap-2"
               >
-                <Key className="w-5 h-5" />
+                <Key className="w-5 h-5 text-black" />
                 Obtenir une clé API
               </a>
               <button className="border border-gray-700 px-8 py-4 rounded-lg font-semibold hover:border-primary/50 transition-colors inline-flex items-center gap-2">
@@ -190,7 +190,7 @@ app.post('/webhooks/ufaranga', (req, res) => {
             <div className="grid md:grid-cols-3 gap-6 mb-10">
               <div className="border border-gray-800 rounded-xl p-6 text-center hover:border-primary/50 transition-colors">
                 <div className="w-16 h-16 rounded-full bg-primary/20 flex items-center justify-center mx-auto mb-4">
-                  <span className="text-3xl font-bold text-primary">1</span>
+                  <span className="text-3xl font-bold text-white">1</span>
                 </div>
                 <h3 className="font-bold mb-2">Créez un compte développeur</h3>
                 <p className="text-sm text-gray-400">Obtenez vos clés API en 30 secondes</p>
@@ -198,7 +198,7 @@ app.post('/webhooks/ufaranga', (req, res) => {
 
               <div className="border border-gray-800 rounded-xl p-6 text-center hover:border-primary/50 transition-colors">
                 <div className="w-16 h-16 rounded-full bg-primary/20 flex items-center justify-center mx-auto mb-4">
-                  <span className="text-3xl font-bold text-primary">2</span>
+                  <span className="text-3xl font-bold text-white">2</span>
                 </div>
                 <h3 className="font-bold mb-2">Installez le SDK</h3>
                 <p className="text-sm text-gray-400">npm, pip, composer ou maven</p>
@@ -303,7 +303,7 @@ app.post('/webhooks/ufaranga', (req, res) => {
               {sdks.map((sdk, i) => (
                 <div key={i} className="border border-gray-800 rounded-xl p-6 hover:border-primary/50 transition-all">
                   <div className="w-14 h-14 rounded-2xl bg-primary/20 flex items-center justify-center mb-4">
-                    <sdk.icon className="w-7 h-7 text-primary" />
+                    <sdk.icon className="w-7 h-7 text-white" />
                   </div>
                   <h3 className="font-bold text-white mb-2">{sdk.lang}</h3>
                   <code className="text-xs text-gray-400 bg-gray-900 px-2 py-1 rounded block mb-4">{sdk.command}</code>

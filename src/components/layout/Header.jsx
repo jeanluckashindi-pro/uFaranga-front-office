@@ -258,7 +258,7 @@ const Header = () => {
   };
 
   return (
-    <header className="sticky top-0 z-50 glass">
+    <header className="sticky top-0 z-[100] glass">
       <nav className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           {/* Brand */}

@@ -67,7 +67,7 @@ const MerchantPayments = () => {
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               <div>
                 <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-6">
-                  <Store className="w-8 h-8 text-primary" />
+                  <Store className="w-8 h-8 text-white" />
                 </div>
                 <h1 className="text-5xl lg:text-6xl font-anton uppercase mb-6">
                   PAIEMENTS MARCHANDS
@@ -176,7 +176,7 @@ const MerchantPayments = () => {
                       <Star className="w-4 h-4 text-yellow-500 fill-yellow-500" />
                       <span className="text-sm font-semibold">{merchant.rating}</span>
                     </div>
-                    <div className="bg-secondary/20 text-secondary px-3 py-1 rounded-full text-xs font-semibold">
+                    <div className="bg-secondary text-black px-3 py-1 rounded-full text-xs font-semibold">
                       {merchant.cashback} cashback
                     </div>
                   </div>
@@ -208,21 +208,21 @@ const MerchantPayments = () => {
           <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
             <div className="text-center">
               <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-4">
-                <Zap className="w-8 h-8 text-primary" />
+                <Zap className="w-8 h-8 text-black" />
               </div>
               <h3 className="text-xl font-semibold mb-2">Instantané</h3>
               <p className="text-gray-400">Paiement en 2 secondes</p>
             </div>
             <div className="text-center">
               <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-4">
-                <Shield className="w-8 h-8 text-primary" />
+                <Shield className="w-8 h-8 text-black" />
               </div>
               <h3 className="text-xl font-semibold mb-2">Sécurisé</h3>
               <p className="text-gray-400">Protection maximale</p>
             </div>
             <div className="text-center">
               <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-4">
-                <TrendingUp className="w-8 h-8 text-primary" />
+                <TrendingUp className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-xl font-semibold mb-2">Cashback</h3>
               <p className="text-gray-400">Gagnez à chaque achat</p>

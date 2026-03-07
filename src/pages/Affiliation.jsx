@@ -178,8 +178,8 @@ const Affiliation = () => {
       <section className="py-20 bg-gradient-to-b from-secondary/10 to-black">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <div className="inline-flex items-center gap-2 bg-secondary/20 text-secondary px-4 py-2 rounded-full mb-6">
-              <Gift className="w-5 h-5" />
+            <div className="inline-flex items-center gap-2 bg-secondary text-black px-4 py-2 rounded-full mb-6">
+              <Gift className="w-5 h-5 text-black" />
               <span className="font-semibold">Programme d'Affiliation</span>
             </div>
             <h1 className="text-5xl lg:text-6xl font-anton uppercase mb-6">
@@ -207,7 +207,7 @@ const Affiliation = () => {
 
             <button className="bg-white text-black px-8 py-4 rounded-lg font-semibold hover:bg-gray-200 transition-colors inline-flex items-center gap-2">
               Devenir affilié
-              <ArrowRight className="w-5 h-5" />
+              <ArrowRight className="w-5 h-5 text-black" />
             </button>
           </div>
         </div>
@@ -254,12 +254,12 @@ const Affiliation = () => {
                 }`}
               >
                 {tier.popular && (
-                  <div className="inline-block bg-secondary text-white px-3 py-1 rounded-full text-xs font-semibold mb-4">
+                  <div className="inline-block bg-secondary text-black px-3 py-1 rounded-full text-xs font-semibold mb-4">
                     POPULAIRE
                   </div>
                 )}
                 <div className={`w-16 h-16 rounded-xl bg-gradient-to-br ${tier.color} flex items-center justify-center mb-4`}>
-                  <Award className="w-8 h-8 text-white" />
+                  <Award className="w-8 h-8 text-black" />
                 </div>
                 <h3 className="text-2xl font-semibold mb-2">{tier.level}</h3>
                 <p className="text-gray-400 text-sm mb-4">{tier.referrals}</p>
@@ -368,7 +368,7 @@ const Affiliation = () => {
             {topAffiliates.map((affiliate, idx) => (
               <div key={idx} className="border border-gray-800 rounded-xl p-6 flex items-center justify-between hover:border-secondary/50 transition-colors">
                 <div className="flex items-center gap-4">
-                  <div className={`w-12 h-12 rounded-full flex items-center justify-center text-white font-bold ${
+                  <div className={`w-12 h-12 rounded-full flex items-center justify-center text-black font-bold ${
                     idx === 0 ? 'bg-gradient-to-br from-yellow-500 to-yellow-700' :
                     idx === 1 ? 'bg-gradient-to-br from-gray-400 to-gray-600' :
                     'bg-gradient-to-br from-orange-600 to-orange-800'

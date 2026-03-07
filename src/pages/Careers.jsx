@@ -103,8 +103,8 @@ const Careers = () => {
       <section className="py-20 bg-gradient-to-b from-secondary/10 to-black">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <div className="inline-flex items-center gap-2 bg-secondary/20 text-secondary px-4 py-2 rounded-full mb-6">
-              <Briefcase className="w-5 h-5" />
+            <div className="inline-flex items-center gap-2 bg-secondary text-black px-4 py-2 rounded-full mb-6">
+              <Briefcase className="w-5 h-5 text-black" />
               <span className="font-semibold">Carrières</span>
             </div>
             <h1 className="text-5xl lg:text-6xl font-anton uppercase mb-6">
@@ -196,14 +196,14 @@ const Careers = () => {
                           {job.title}
                         </h3>
                         <div className="flex flex-wrap gap-2 mb-4">
-                          <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-semibold">
+                          <span className="px-3 py-1 bg-secondary text-black rounded-full text-xs font-semibold">
                             {job.department}
                           </span>
-                          <span className="px-3 py-1 bg-secondary/10 text-secondary rounded-full text-xs font-semibold">
+                          <span className="px-3 py-1 bg-secondary text-black rounded-full text-xs font-semibold">
                             {job.type}
                           </span>
                           <span className="px-3 py-1 border border-gray-800 rounded-full text-xs font-semibold flex items-center gap-1">
-                            <MapPin className="w-3 h-3" />
+                            <MapPin className="w-5 h-5 text-black" />
                             {job.location}
                           </span>
                         </div>

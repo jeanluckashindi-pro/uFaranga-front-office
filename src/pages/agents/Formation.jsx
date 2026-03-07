@@ -51,7 +51,7 @@ const Formation = () => {
       <Section className="relative z-10">
         <div className="max-w-4xl mx-auto text-center mb-16">
           <div className="inline-flex items-center justify-center w-20 h-20 rounded-full bg-primary/10 mb-6">
-            <GraduationCap className="w-10 h-10 text-primary" />
+            <GraduationCap className="w-10 h-10 text-black" />
           </div>
           <h1 className="text-5xl md:text-6xl font-anton uppercase mb-6">Formation Agent</h1>
           <p className="text-xl text-gray-300 mb-8">
@@ -64,7 +64,7 @@ const Formation = () => {
             <GlassCard key={i} className="bg-black/40 border-white/10 p-8">
               <div className="flex items-start gap-4 mb-4">
                 <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center shrink-0">
-                  <module.icon className="w-6 h-6 text-primary" />
+                  <module.icon className="w-6 h-6 text-white" />
                 </div>
                 <div className="flex-1">
                   <h3 className="text-xl font-bold mb-1">{module.title}</h3>

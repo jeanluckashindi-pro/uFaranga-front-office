@@ -219,12 +219,12 @@ const Blog = () => {
       <div className="container mx-auto px-4 py-12 relative z-10">
         {/* Hero */}
         <div className="max-w-4xl mx-auto text-center mb-16">
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 mb-6">
-            <BookOpen className="w-4 h-4 text-primary" />
-            <span className="text-sm font-medium text-primary">Blog uFaranga</span>
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-secondary mb-6">
+            <BookOpen className="w-4 h-4 text-black" />
+            <span className="text-sm font-medium text-black">Blog uFaranga</span>
           </div>
           <h1 className="text-5xl md:text-6xl font-anton uppercase mb-6">
-            Actualités & <span className="text-primary">Conseils</span>
+            Actualités & <span className="text-white">Conseils</span>
           </h1>
           <p className="text-xl text-gray-400 mb-8">
             Éducation financière, success stories et nouveautés de la fintech burundaise
@@ -247,7 +247,7 @@ const Blog = () => {
         {featuredArticles.length > 0 && (
           <div className="mb-16 max-w-6xl mx-auto">
             <h2 className="text-3xl font-anton uppercase mb-8 flex items-center gap-3">
-              <Sparkles className="w-8 h-8 text-primary" />
+              <Sparkles className="w-8 h-8 text-white" />
               À LA UNE
             </h2>
             <div className="grid md:grid-cols-2 gap-6">

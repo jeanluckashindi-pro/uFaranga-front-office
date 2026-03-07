@@ -125,8 +125,8 @@ const Webinaires = () => {
       <section className="py-20 bg-gradient-to-b from-primary/10 to-black">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <div className="inline-flex items-center gap-2 bg-primary/20 text-primary px-4 py-2 rounded-full mb-6">
-              <Video className="w-5 h-5" />
+            <div className="inline-flex items-center gap-2 bg-secondary text-black px-4 py-2 rounded-full mb-6">
+              <Video className="w-5 h-5 text-black" />
               <span className="font-semibold">Webinaires & Formations</span>
             </div>
             <h1 className="text-5xl lg:text-6xl font-anton uppercase mb-6">
@@ -154,7 +154,7 @@ const Webinaires = () => {
                       <span className="px-3 py-1 bg-primary/30 text-primary text-xs font-semibold rounded-full">
                         {webinar.level}
                       </span>
-                      <span className="px-3 py-1 bg-black/30 text-white text-xs font-semibold rounded-full">
+                      <span className="px-3 py-1 bg-black/30 text-black text-xs font-semibold rounded-full">
                         {webinar.language}
                       </span>
                     </div>
@@ -164,22 +164,22 @@ const Webinaires = () => {
 
                   <div className="p-6 space-y-3">
                     <div className="flex items-center gap-2 text-sm">
-                      <Calendar className="w-4 h-4 text-primary" />
+                      <Calendar className="w-4 h-4 text-white" />
                       <span>{new Date(webinar.date).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}</span>
                     </div>
                     <div className="flex items-center gap-2 text-sm">
-                      <Clock className="w-4 h-4 text-primary" />
+                      <Clock className="w-4 h-4 text-white" />
                       <span>{webinar.time}</span>
                     </div>
                     <div className="flex items-center gap-2 text-sm">
-                      <Users className="w-4 h-4 text-primary" />
+                      <Users className="w-4 h-4 text-white" />
                       <span>{webinar.attendees}/{webinar.maxAttendees} inscrits</span>
                     </div>
 
                     <div className="pt-4 border-t border-gray-800">
                       <div className="flex items-center gap-3 mb-4">
                         <div className="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center">
-                          <Users className="w-5 h-5 text-primary" />
+                          <Users className="w-5 h-5 text-white" />
                         </div>
                         <div>
                           <div className="font-semibold text-sm">{webinar.speaker}</div>
@@ -257,7 +257,7 @@ const Webinaires = () => {
 
                     <div className="flex items-center gap-4 text-sm text-gray-500 mb-4">
                       <div className="flex items-center gap-1">
-                        <Calendar className="w-4 h-4" />
+                        <Calendar className="w-5 h-5 text-black" />
                         {new Date(webinar.date).toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' })}
                       </div>
                       <div className="flex items-center gap-1">

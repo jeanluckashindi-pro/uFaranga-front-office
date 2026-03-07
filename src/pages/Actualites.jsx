@@ -142,8 +142,8 @@ const Actualites = () => {
       <section className="py-20 bg-gradient-to-b from-primary/10 to-black">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <div className="inline-flex items-center gap-2 bg-primary/20 text-primary px-4 py-2 rounded-full mb-6">
-              <Globe className="w-5 h-5" />
+            <div className="inline-flex items-center gap-2 bg-secondary text-black px-4 py-2 rounded-full mb-6">
+              <Globe className="w-5 h-5 text-black" />
               <span className="font-semibold">Actualités</span>
             </div>
             <h1 className="text-5xl lg:text-6xl font-anton uppercase mb-6">
@@ -161,7 +161,7 @@ const Actualites = () => {
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                   placeholder="Rechercher une actualité..."
-                  className="w-full px-6 py-4 pr-12 rounded-lg bg-black border border-gray-700 text-white placeholder-gray-500 focus:outline-none focus:border-primary transition-colors"
+                  className="w-full px-6 py-4 pr-12 rounded-lg bg-black border border-gray-700 text-black placeholder-gray-500 focus:outline-none focus:border-primary transition-colors"
                 />
                 <Search className="absolute right-4 top-1/2 transform -translate-y-1/2 w-5 h-5 text-gray-400" />
               </div>
@@ -208,11 +208,11 @@ const Actualites = () => {
             >
               <div className="grid md:grid-cols-2 gap-8 p-8">
                 <div className="flex items-center justify-center bg-gradient-to-br from-primary/20 to-primary/5 rounded-xl p-12">
-                  <featuredNews.image className="w-32 h-32 text-primary" />
+                  <featuredNews.image className="w-32 h-32 text-white" />
                 </div>
                 <div className="flex flex-col justify-center">
-                  <div className="inline-flex items-center gap-2 bg-secondary/20 text-secondary px-3 py-1 rounded-full text-xs font-semibold mb-4 w-fit">
-                    <Tag className="w-3 h-3" />
+                  <div className="inline-flex items-center gap-2 bg-secondary text-black px-3 py-1 rounded-full text-xs font-semibold mb-4 w-fit">
+                    <Tag className="w-5 h-5 text-black" />
                     À LA UNE
                   </div>
                   <h2 className="text-3xl font-anton uppercase mb-4 group-hover:text-primary transition-colors">
@@ -256,10 +256,10 @@ const Actualites = () => {
                   className="border border-gray-800 rounded-xl overflow-hidden hover:border-primary/50 transition-colors group"
                 >
                   <div className="aspect-video bg-gradient-to-br from-primary/20 to-primary/5 flex items-center justify-center">
-                    <item.image className="w-16 h-16 text-primary" />
+                    <item.image className="w-16 h-16 text-black" />
                   </div>
                   <div className="p-6">
-                    <div className="inline-block bg-primary/10 text-primary px-3 py-1 rounded-full text-xs font-semibold mb-3">
+                    <div className="inline-block bg-secondary text-black px-3 py-1 rounded-full text-xs font-semibold mb-3">
                       {item.categoryName}
                     </div>
                     <h3 className="text-xl font-semibold mb-3 group-hover:text-primary transition-colors">
@@ -312,7 +312,7 @@ const Actualites = () => {
               <input
                 type="email"
                 placeholder="Votre email"
-                className="flex-1 px-6 py-4 rounded-lg bg-black border border-gray-700 text-white placeholder-gray-500 focus:outline-none focus:border-primary transition-colors"
+                className="flex-1 px-6 py-4 rounded-lg bg-black border border-gray-700 text-black placeholder-gray-500 focus:outline-none focus:border-primary transition-colors"
               />
               <button className="bg-white text-black px-8 py-4 rounded-lg font-semibold hover:bg-gray-200 transition-colors whitespace-nowrap">
                 S'abonner

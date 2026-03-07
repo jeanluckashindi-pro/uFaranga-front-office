@@ -136,8 +136,8 @@ const DeveloperSignup = () => {
         <div className="max-w-4xl mx-auto">
           {/* Header */}
           <div className="text-center mb-12">
-            <div className="inline-flex items-center gap-2 bg-primary/20 text-primary px-4 py-2 rounded-full mb-6">
-              <Code className="w-5 h-5" />
+            <div className="inline-flex items-center gap-2 bg-secondary text-black px-4 py-2 rounded-full mb-6">
+              <Code className="w-5 h-5 text-black" />
               <span className="font-semibold">Inscription Développeur</span>
             </div>
             <h1 className="text-4xl lg:text-5xl font-anton uppercase mb-4">
@@ -160,7 +160,7 @@ const DeveloperSignup = () => {
                         : 'border-gray-700 text-gray-500'
                     }`}>
                       {currentStep > step.number ? (
-                        <CheckCircle className="w-6 h-6" />
+                        <CheckCircle className="w-5 h-5 text-black" />
                       ) : (
                         <step.icon className="w-6 h-6" />
                       )}
@@ -689,7 +689,7 @@ const DeveloperSignup = () => {
                               : 'border-gray-800 hover:border-gray-700'
                           }`}
                         >
-                          <Smartphone className="w-6 h-6 mx-auto mb-2 text-primary" />
+                          <Smartphone className="w-6 h-6 mx-auto mb-2 text-white" />
                           <div className="text-sm font-semibold">{platform}</div>
                         </button>
                       ))}
@@ -722,7 +722,7 @@ const DeveloperSignup = () => {
                           checked={formData.environment === 'production'}
                           onChange={handleInputChange}
                         />
-                        <Server className="w-5 h-5 text-primary" />
+                        <Server className="w-5 h-5 text-white" />
                         <div>
                           <div className="font-semibold">Production</div>
                           <div className="text-xs text-gray-400">Transactions réelles</div>
@@ -772,7 +772,7 @@ const DeveloperSignup = () => {
                             checked={formData.paymentMethods.includes(method)}
                             onChange={() => handlePaymentMethodToggle(method)}
                           />
-                          <CreditCard className="w-5 h-5 text-primary" />
+                          <CreditCard className="w-5 h-5 text-white" />
                           <span className="font-semibold">{method}</span>
                         </label>
                       ))}

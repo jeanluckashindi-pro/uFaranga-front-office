@@ -42,7 +42,7 @@ const Investissements = () => {
       <Section className="relative z-10">
         <div className="max-w-4xl mx-auto text-center mb-16">
           <div className="inline-flex items-center justify-center w-20 h-20 rounded-full bg-primary/10 mb-6">
-            <TrendingUp className="w-10 h-10 text-primary" />
+            <TrendingUp className="w-10 h-10 text-black" />
           </div>
           <h1 className="text-5xl md:text-6xl font-anton uppercase mb-6">Investissements</h1>
           <p className="text-xl text-gray-300 mb-8">
@@ -68,7 +68,7 @@ const Investissements = () => {
                 </div>
                 <div className="flex justify-between">
                   <span className="text-gray-400">Minimum</span>
-                  <span className="font-bold text-primary">{option.minAmount}</span>
+                  <span className="font-bold text-white">{option.minAmount}</span>
                 </div>
               </div>
               <GradientButton className="w-full">Investir</GradientButton>
@@ -81,7 +81,7 @@ const Investissements = () => {
           <div className="grid md:grid-cols-2 gap-8">
             <div className="flex gap-4">
               <div className="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center shrink-0">
-                <Target className="w-6 h-6 text-primary" />
+                <Target className="w-6 h-6 text-white" />
               </div>
               <div>
                 <h4 className="font-bold mb-2">Accessible à tous</h4>

@@ -113,8 +113,8 @@ const Team = () => {
       <section className="py-20 bg-gradient-to-b from-primary/10 to-black">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <div className="inline-flex items-center gap-2 bg-primary/20 text-primary px-4 py-2 rounded-full mb-6">
-              <Users className="w-5 h-5" />
+            <div className="inline-flex items-center gap-2 bg-secondary text-black px-4 py-2 rounded-full mb-6">
+              <Users className="w-5 h-5 text-black" />
               <span className="font-semibold">Notre Équipe</span>
             </div>
             <h1 className="text-5xl lg:text-6xl font-anton uppercase mb-6">
@@ -148,7 +148,7 @@ const Team = () => {
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
             {leadership.map((member, idx) => (
               <div key={idx} className="border border-gray-800 rounded-xl p-6 text-center hover:border-primary/50 transition-colors group">
-                <div className="w-24 h-24 rounded-full bg-gradient-to-br from-primary to-blue-800 flex items-center justify-center text-white font-bold text-2xl mx-auto mb-4">
+                <div className="w-24 h-24 rounded-full bg-gradient-to-br from-primary to-blue-800 flex items-center justify-center text-black font-bold text-2xl mx-auto mb-4">
                   {member.avatar}
                 </div>
                 <h3 className="text-xl font-semibold mb-1">{member.name}</h3>
@@ -156,13 +156,13 @@ const Team = () => {
                 <p className="text-gray-400 text-sm mb-6">{member.bio}</p>
                 <div className="flex items-center justify-center gap-3">
                   <a href={member.linkedin} className="w-8 h-8 rounded-lg border border-gray-800 flex items-center justify-center hover:border-primary hover:bg-primary/10 transition-colors">
-                    <Linkedin className="w-4 h-4 text-primary" />
+                    <Linkedin className="w-4 h-4 text-white" />
                   </a>
                   <a href={member.twitter} className="w-8 h-8 rounded-lg border border-gray-800 flex items-center justify-center hover:border-primary hover:bg-primary/10 transition-colors">
-                    <Twitter className="w-4 h-4 text-primary" />
+                    <Twitter className="w-4 h-4 text-white" />
                   </a>
                   <a href={`mailto:${member.email}`} className="w-8 h-8 rounded-lg border border-gray-800 flex items-center justify-center hover:border-primary hover:bg-primary/10 transition-colors">
-                    <Mail className="w-4 h-4 text-primary" />
+                    <Mail className="w-4 h-4 text-white" />
                   </a>
                 </div>
               </div>
@@ -183,12 +183,12 @@ const Team = () => {
               <div key={idx} className="border border-gray-800 rounded-xl p-6 hover:border-primary/50 transition-colors">
                 <div className="flex items-start gap-4 mb-4">
                   <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0">
-                    <dept.icon className="w-6 h-6 text-primary" />
+                    <dept.icon className="w-6 h-6 text-white" />
                   </div>
                   <div className="flex-1">
                     <div className="flex items-center justify-between mb-2">
                       <h3 className="text-lg font-semibold">{dept.name}</h3>
-                      <span className="text-2xl font-anton text-primary">{dept.count}</span>
+                      <span className="text-2xl font-anton text-white">{dept.count}</span>
                     </div>
                     <p className="text-gray-400 text-sm">{dept.description}</p>
                   </div>
@@ -210,7 +210,7 @@ const Team = () => {
             {values.map((value, idx) => (
               <div key={idx} className="border border-gray-800 rounded-xl p-8 text-center hover:border-primary/50 transition-colors">
                 <div className="w-16 h-16 rounded-xl bg-primary/10 flex items-center justify-center mx-auto mb-6">
-                  <value.icon className="w-8 h-8 text-primary" />
+                  <value.icon className="w-8 h-8 text-white" />
                 </div>
                 <h3 className="text-xl font-semibold mb-3">{value.title}</h3>
                 <p className="text-gray-400">{value.description}</p>

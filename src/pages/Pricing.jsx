@@ -173,8 +173,8 @@ const Pricing = () => {
       <section className="py-20 bg-gradient-to-b from-primary/10 to-black">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <div className="inline-flex items-center gap-2 bg-secondary/20 text-secondary px-4 py-2 rounded-full mb-6">
-              <Gift className="w-5 h-5" />
+            <div className="inline-flex items-center gap-2 bg-secondary text-black px-4 py-2 rounded-full mb-6">
+              <Gift className="w-5 h-5 text-black" />
               <span className="font-semibold">0% de frais pendant 3 mois</span>
             </div>
             <h1 className="text-5xl lg:text-6xl font-anton uppercase mb-6">
@@ -250,9 +250,9 @@ const Pricing = () => {
                   </div>
                   <div className="flex flex-col items-center justify-center">
                     <div className="w-12 h-12 rounded-xl bg-primary/20 flex items-center justify-center mb-2">
-                      <Zap className="w-6 h-6 text-primary" />
+                      <Zap className="w-6 h-6 text-black" />
                     </div>
-                    <span className="text-sm font-bold text-primary">uFaranga</span>
+                    <span className="text-sm font-bold text-white">uFaranga</span>
                   </div>
                   <div className="flex flex-col items-center justify-center">
                     <div className="w-12 h-12 rounded-xl bg-gray-800 flex items-center justify-center mb-2">
@@ -289,7 +289,7 @@ const Pricing = () => {
                         <div className="font-semibold text-white mb-1">{row.service}</div>
                         {row.highlight && (
                           <div className="inline-flex items-center gap-1 text-xs text-secondary">
-                            <TrendingDown className="w-3 h-3" />
+                            <TrendingDown className="w-5 h-5 text-white" />
                             <span>Meilleur prix</span>
                           </div>
                         )}
@@ -299,7 +299,7 @@ const Pricing = () => {
                     {/* uFaranga */}
                     <div className="flex items-center justify-center">
                       <div className="text-center">
-                        <div className="inline-flex items-center gap-2 bg-secondary/10 border border-secondary/20 rounded-lg px-4 py-2">
+                        <div className="inline-flex items-center gap-2 bg-secondary rounded-lg px-4 py-2">
                           <Check className="w-5 h-5 text-secondary" />
                           <span className="text-lg font-bold text-secondary">{row.ufaranga}</span>
                         </div>
@@ -407,7 +407,7 @@ const Pricing = () => {
             <div className="border border-gray-800 rounded-xl p-8 hover:border-primary/50 transition-colors">
               <div className="flex items-center gap-3 mb-6">
                 <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center">
-                  <DollarSign className="w-6 h-6 text-primary" />
+                  <DollarSign className="w-6 h-6 text-white" />
                 </div>
                 <h3 className="text-xl font-semibold">Retrait agent</h3>
               </div>
@@ -425,7 +425,7 @@ const Pricing = () => {
             <div className="border border-gray-800 rounded-xl p-8 hover:border-primary/50 transition-colors">
               <div className="flex items-center gap-3 mb-6">
                 <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center">
-                  <CreditCard className="w-6 h-6 text-primary" />
+                  <CreditCard className="w-6 h-6 text-white" />
                 </div>
                 <h3 className="text-xl font-semibold">Marchands</h3>
               </div>
@@ -463,12 +463,12 @@ const Pricing = () => {
                 }`}
               >
                 {plan.popular && (
-                  <div className="inline-block bg-primary text-white px-3 py-1 rounded-full text-xs font-semibold mb-4">
+                  <div className="inline-block bg-secondary text-black px-3 py-1 rounded-full text-xs font-semibold mb-4">
                     POPULAIRE
                   </div>
                 )}
                 <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-4">
-                  <plan.icon className="w-7 h-7 text-primary" />
+                  <plan.icon className="w-7 h-7 text-black" />
                 </div>
                 <h3 className="text-2xl font-semibold mb-2">{plan.name}</h3>
                 <p className="text-gray-400 mb-4">{plan.description}</p>

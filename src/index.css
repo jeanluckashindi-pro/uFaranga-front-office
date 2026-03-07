@@ -1,48 +1,160 @@
-@import url('https://fonts.googleapis.com/css2?family=Anton&family=Bangers&family=Cookie&family=Kaushan+Script&family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Allan:wght@400;700&family=Anton&family=Antonio:wght@100..700&family=Bangers&family=Cookie&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Luckiest+Guy&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
+/* Couleurs du projet */
 @layer base {
-  * {
-    @apply border-gray-800;
+  :root {
+    --primary: #007BFF;
+    --secondary: #F58424;
+    --text: #F9F9F9;
+    --light-gray: #F8F9FA;
+    --background: #00070F;
+    --card: #181F27;
+    --dark-blue: #000C18;
+    --dark-gray: #343A40;
+    --red-color: #8B1538;
   }
 
+  /* Police par défaut - Open Sans pour le corps, Josefin Sans pour les titres */
   body {
-    @apply bg-black text-white font-inter;
+    font-family: 'Open Sans', sans-serif;
+    background-color: #00070F;
+    color: #F9F9F9;
+    overflow-x: hidden;
+  }
+
+  html {
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Josefin Sans', sans-serif;
   }
 }
 
+/* Scrollbar personnalisée */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #00070F;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #007BFF 0%, #F58424 100%);
+  border-radius: 10px;
+  border: 2px solid #00070F;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #0066DD 0%, #E67310 100%);
+}
+
+::-webkit-scrollbar-corner {
+  background: #00070F;
+}
+
+/* Firefox scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #007BFF #00070F;
+}
+
+/* Select dropdown personnalisé */
+select {
+  background-image: none;
+}
+
+select option {
+  background-color: #181F27;
+  color: #F9F9F9;
+  padding: 8px;
+}
+
+select option:hover {
+  background-color: #007BFF;
+}
+
+/* Skeleton loading - shimmer fluide */
+@keyframes skeleton-shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(
+    90deg,
+    var(--dark-gray) 0%,
+    var(--card) 20%,
+    var(--dark-gray) 40%,
+    var(--dark-gray) 100%
+  );
+  background-size: 200% 100%;
+  animation: skeleton-shimmer 1.5s ease-in-out infinite;
+  border-radius: 4px;
+}
+
+.skeleton-shimmer-dark {
+  background: linear-gradient(
+    90deg,
+    rgba(52, 58, 64, 0.4) 0%,
+    rgba(52, 58, 64, 0.7) 20%,
+    rgba(52, 58, 64, 0.4) 40%,
+    rgba(52, 58, 64, 0.4) 100%
+  );
+  background-size: 200% 100%;
+  animation: skeleton-shimmer 1.5s ease-in-out infinite;
+  border-radius: 4px;
+}
+
 @layer utilities {
-  .text-glow {
-    text-shadow: 0 0 10px rgba(255, 255, 255, 0.5), 0 0 20px rgba(255, 255, 255, 0.3);
+  /* Couleurs du projet */
+  .bg-primary {
+    background-color: var(--primary);
   }
 
-  .hide-scrollbar::-webkit-scrollbar {
-    display: none;
+  .bg-secondary {
+    background-color: var(--secondary);
   }
 
-  .hide-scrollbar {
-    -ms-overflow-style: none;
-    scrollbar-width: none;
+  .text-primary {
+    color: var(--primary);
   }
 
-  /* Font families */
-  .font-inter {
-    font-family: 'Inter', sans-serif;
+  .text-secondary {
+    color: var(--secondary);
   }
 
-  .font-poppins {
-    font-family: 'Poppins', sans-serif;
+  .border-primary {
+    border-color: var(--primary);
   }
 
-  .font-roboto {
-    font-family: 'Roboto', sans-serif;
+  .border-secondary {
+    border-color: var(--secondary);
+  }
+
+  /* Classes de polices */
+  .font-body {
+    font-family: 'Open Sans', sans-serif;
+  }
+
+  .font-heading {
+    font-family: 'Josefin Sans', sans-serif;
   }
 
   .font-anton {
     font-family: 'Anton', sans-serif;
+  }
+
+  .font-antonio {
+    font-family: 'Antonio', sans-serif;
   }
 
   .font-bangers {
@@ -53,67 +165,120 @@
     font-family: 'Cookie', cursive;
   }
 
-  .font-kaushan {
-    font-family: 'Kaushan Script', cursive;
+  .font-allan {
+    font-family: 'Allan', cursive;
   }
 
-  /* Custom Utilities */
-  .glass {
-    @apply bg-white/5 backdrop-blur-md border border-white/10;
+  .font-luckiest {
+    font-family: 'Luckiest Guy', cursive;
   }
 
-  .glass-hover {
-    @apply hover:bg-white/10 hover:border-white/20 transition-all duration-300;
-  }
-
-  .text-gradient {
-    @apply bg-clip-text text-transparent bg-gradient-to-r from-white via-gray-200 to-gray-400;
-  }
-
-  .text-gradient-primary {
-    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-primary-400;
-  }
-
-  /* Custom Scrollbar */
-  ::-webkit-scrollbar {
-    width: 8px;
-  }
-
-  ::-webkit-scrollbar-track {
-    @apply bg-black;
-  }
-
-  ::-webkit-scrollbar-thumb {
-    @apply bg-gray-700 rounded-full hover:bg-gray-600 transition-colors;
+  .font-ubuntu {
+    font-family: 'Ubuntu', sans-serif;
   }
 }
 
-/* Animations */
-.delay-100 {
-  animation-delay: 100ms;
+/* Custom DataTable Scroll */
+.custom-datatable .p-datatable-wrapper {
+  overflow-x: auto;
 }
 
-.delay-200 {
-  animation-delay: 200ms;
+.overflow-x-auto::-webkit-scrollbar {
+  height: 8px;
 }
 
-.delay-300 {
-  animation-delay: 300ms;
+.overflow-x-auto::-webkit-scrollbar-track {
+  background: #181F27;
+  border-radius: 4px;
 }
 
-.delay-400 {
-  animation-delay: 400ms;
+.overflow-x-auto::-webkit-scrollbar-thumb {
+  background: #343A40;
+  border-radius: 4px;
 }
 
-.delay-500 {
-  animation-delay: 500ms;
+.overflow-x-auto::-webkit-scrollbar-thumb:hover {
+  background: #495057;
 }
 
-/* Animation Play State */
-.pause-on-hover:hover {
-  animation-play-state: paused;
+/* Custom PrimeReact Checkbox for Login */
+.p-checkbox .p-checkbox-box {
+  background-color: transparent !important;
+  border: 1px solid #9CA3AF !important;
+  border-radius: 4px !important;
 }
 
-.running {
-  animation-play-state: running;
+.p-checkbox .p-checkbox-box.p-highlight {
+  background-color: #007BFF !important;
+  border-color: #007BFF !important;
+}
+
+.p-checkbox .p-checkbox-box:not(.p-disabled):hover {
+  border-color: #007BFF !important;
+}
+
+.p-checkbox .p-checkbox-box .p-checkbox-icon {
+  color: white !important;
+}
+
+/* Password Input Eye Icon */
+.password-input-icon {
+  color: #9CA3AF;
+  transition: color 0.2s;
+}
+
+.password-input-icon:hover {
+  color: #F9F9F9;
+}
+
+/* Animation pour l'alerte de sessions multiples */
+@keyframes slide-in {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-in {
+  animation: slide-in 0.3s ease-out;
+}
+
+/* Animation skeleton pour le chargement */
+@keyframes skeleton-pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}
+
+.animate-pulse {
+  animation: skeleton-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Animation de shimmer pour skeleton */
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+.animate-shimmer {
+  animation: shimmer 2s infinite;
+  background: linear-gradient(
+    to right,
+    #343A40 0%,
+    #495057 20%,
+    #343A40 40%,
+    #343A40 100%
+  );
+  background-size: 1000px 100%;
 }

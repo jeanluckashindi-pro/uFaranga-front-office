@@ -140,8 +140,8 @@ const Paie = () => {
         <div className="max-w-6xl mx-auto mb-20">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <div className="inline-flex items-center gap-2 bg-primary/20 text-primary px-4 py-2 rounded-full mb-6">
-                <Shield className="w-5 h-5" />
+              <div className="inline-flex items-center gap-2 bg-secondary text-black px-4 py-2 rounded-full mb-6">
+                <Shield className="w-5 h-5 text-black" />
                 <span className="font-semibold">Conforme INSS & IPR</span>
               </div>
               <h1 className="text-5xl lg:text-6xl font-anton uppercase mb-6">
@@ -182,7 +182,7 @@ const Paie = () => {
                   onClick={() => setShowSalaries(!showSalaries)}
                   className="p-2 bg-white/5 rounded-lg hover:bg-white/10 transition-colors"
                 >
-                  {showSalaries ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+                  {showSalaries ? <EyeOff className="w-5 h-5 text-white" /> : <Eye className="w-4 h-4" />}
                 </button>
               </div>
 
@@ -258,7 +258,7 @@ const Paie = () => {
               <GlassCard key={i} className="bg-black/40 border-white/10 p-8 hover:border-primary/30 transition-all">
                 <div className="flex gap-4 mb-6">
                   <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center shrink-0">
-                    <feature.icon className="w-7 h-7 text-primary" />
+                    <feature.icon className="w-7 h-7 text-white" />
                   </div>
                   <div>
                     <h3 className="text-xl font-bold mb-2">{feature.title}</h3>
@@ -360,7 +360,7 @@ const Paie = () => {
             {useCases.map((useCase, i) => (
               <GlassCard key={i} className="bg-black/40 border-white/10 p-8">
                 <div className="flex items-center gap-3 mb-4">
-                  <Building className="w-8 h-8 text-primary" />
+                  <Building className="w-8 h-8 text-white" />
                   <div>
                     <h4 className="font-bold">{useCase.company}</h4>
                     <div className="text-xs text-gray-400">{useCase.employees} employés</div>

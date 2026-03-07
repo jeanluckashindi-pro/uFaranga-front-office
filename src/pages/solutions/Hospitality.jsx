@@ -50,7 +50,7 @@ const Hospitality = () => {
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               <div>
                 <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-6">
-                  <Building2 className="w-8 h-8 text-primary" />
+                  <Building2 className="w-8 h-8 text-white" />
                 </div>
                 <h1 className="text-5xl lg:text-6xl font-anton uppercase mb-6">
                   SOLUTIONS HÔTELLERIE
@@ -86,7 +86,7 @@ const Hospitality = () => {
                 {features.map((feature, idx) => (
                   <div key={idx} className="bg-gray-900 rounded-xl p-6 flex items-start gap-4">
                     <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
-                      <feature.icon className="w-6 h-6 text-primary" />
+                      <feature.icon className="w-6 h-6 text-white" />
                     </div>
                     <div>
                       <h3 className="font-semibold text-lg mb-1">{feature.title}</h3>
@@ -107,7 +107,7 @@ const Hospitality = () => {
             {establishments.map((establishment, idx) => (
               <div key={idx} className="bg-gray-900/40 border border-white/10 rounded-xl p-6 text-center hover:bg-gray-900/60 transition-all">
                 <div className="w-14 h-14 rounded-2xl bg-primary/20 flex items-center justify-center mx-auto mb-4">
-                  <establishment.iconComponent className="w-7 h-7 text-primary" />
+                  <establishment.iconComponent className="w-7 h-7 text-white" />
                 </div>
                 <h3 className="font-semibold mb-2">{establishment.type}</h3>
                 <div className="text-sm text-gray-400">{establishment.count}</div>

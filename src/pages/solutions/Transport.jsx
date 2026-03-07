@@ -50,7 +50,7 @@ const Transport = () => {
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               <div>
                 <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-6">
-                  <Truck className="w-8 h-8 text-primary" />
+                  <Truck className="w-8 h-8 text-white" />
                 </div>
                 <h1 className="text-5xl lg:text-6xl font-anton uppercase mb-6">
                   SOLUTIONS TRANSPORT
@@ -86,7 +86,7 @@ const Transport = () => {
                 {features.map((feature, idx) => (
                   <div key={idx} className="bg-gray-900 rounded-xl p-6 flex items-start gap-4">
                     <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
-                      <feature.icon className="w-6 h-6 text-primary" />
+                      <feature.icon className="w-6 h-6 text-white" />
                     </div>
                     <div>
                       <h3 className="font-semibold text-lg mb-1">{feature.title}</h3>

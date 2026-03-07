@@ -77,7 +77,7 @@ const PhysicalCard = () => {
               {/* Left Content */}
               <div>
                 <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-6">
-                  <CreditCard className="w-8 h-8 text-primary" />
+                  <CreditCard className="w-8 h-8 text-white" />
                 </div>
                 <h1 className="text-5xl lg:text-6xl font-anton uppercase mb-6">
                   CARTE PHYSIQUE INTERNATIONALE
@@ -151,7 +151,7 @@ const PhysicalCard = () => {
                       } transition-all`}
                     >
                       {design.popular && (
-                        <div className="absolute -top-2 -right-2 bg-secondary text-white text-xs px-2 py-1 rounded-full font-semibold">
+                        <div className="absolute -top-2 -right-2 bg-secondary text-black text-xs px-2 py-1 rounded-full font-semibold">
                           Populaire
                         </div>
                       )}
@@ -172,7 +172,7 @@ const PhysicalCard = () => {
             {features.map((feature, idx) => (
               <div key={idx} className="text-center">
                 <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-4">
-                  <feature.icon className="w-8 h-8 text-primary" />
+                  <feature.icon className="w-8 h-8 text-black" />
                 </div>
                 <h3 className="text-xl font-semibold mb-2">{feature.title}</h3>
                 <p className="text-gray-400">{feature.description}</p>
@@ -192,7 +192,7 @@ const PhysicalCard = () => {
                 <div key={idx} className="relative">
                   <div className="bg-gray-900 rounded-xl p-6 text-center">
                     <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-4">
-                      <step.icon className="w-8 h-8 text-primary" />
+                      <step.icon className="w-8 h-8 text-black" />
                     </div>
                     <h3 className="text-lg font-semibold mb-2">{step.title}</h3>
                     <p className="text-gray-400 text-sm">{step.description}</p>

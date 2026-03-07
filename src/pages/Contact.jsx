@@ -130,8 +130,8 @@ const Contact = () => {
       <section className="py-20 bg-gradient-to-b from-primary/10 to-black">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <div className="inline-flex items-center gap-2 bg-primary/20 text-primary px-4 py-2 rounded-full mb-6">
-              <Headphones className="w-5 h-5" />
+            <div className="inline-flex items-center gap-2 bg-secondary text-black px-4 py-2 rounded-full mb-6">
+              <Headphones className="w-5 h-5 text-black" />
               <span className="font-semibold">Contactez-nous</span>
             </div>
             <h1 className="text-5xl lg:text-6xl font-anton uppercase mb-6">
@@ -200,7 +200,7 @@ const Contact = () => {
                         value={formData.name}
                         onChange={handleInputChange}
                         placeholder="Jean Mukiza"
-                        className="w-full px-4 py-3 rounded-lg bg-black border border-gray-700 text-white focus:outline-none focus:border-primary transition-colors"
+                        className="w-full px-4 py-3 rounded-lg bg-black border border-gray-700 text-black focus:outline-none focus:border-primary transition-colors"
                         required
                       />
                     </div>
@@ -273,7 +273,7 @@ const Contact = () => {
                     type="submit"
                     className="w-full bg-white text-black px-8 py-4 rounded-lg font-semibold hover:bg-gray-200 transition-colors inline-flex items-center justify-center gap-2"
                   >
-                    <Send className="w-5 h-5" />
+                    <Send className="w-5 h-5 text-white" />
                     Envoyer le message
                   </button>
                 </form>
@@ -320,7 +320,7 @@ const Contact = () => {
               {/* Hours */}
               <div className="border border-gray-800 rounded-xl p-6">
                 <h3 className="text-xl font-semibold mb-6 flex items-center gap-2">
-                  <Clock className="w-5 h-5 text-primary" />
+                  <Clock className="w-5 h-5 text-white" />
                   Horaires d'ouverture
                 </h3>
                 <div className="space-y-3 text-sm">
@@ -360,7 +360,7 @@ const Contact = () => {
             {offices.map((office, idx) => (
               <div key={idx} className="border border-gray-800 rounded-xl p-6 hover:border-primary/50 transition-colors">
                 <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4">
-                  <Building2 className="w-6 h-6 text-primary" />
+                  <Building2 className="w-6 h-6 text-white" />
                 </div>
                 <h3 className="text-xl font-semibold mb-4">{office.city}</h3>
                 <div className="space-y-3 text-sm">

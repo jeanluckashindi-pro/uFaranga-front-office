@@ -327,7 +327,7 @@ const PartnersList = () => {
                     <div className="w-16 h-16 rounded-xl bg-gradient-to-br from-primary to-blue-800 flex items-center justify-center text-white font-bold text-xl">
                       {partner.logo}
                     </div>
-                    <div className="px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-semibold">
+                    <div className="px-3 py-1 rounded-full bg-secondary/10 text-secondary text-xs font-semibold">
                       {categories.find(c => c.id === partner.category)?.name}
                     </div>
                   </div>

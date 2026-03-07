@@ -8,7 +8,7 @@ const Tontines = () => {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
             <div className="inline-flex items-center justify-center w-20 h-20 rounded-full bg-primary/10 mb-6">
-              <Users className="w-10 h-10 text-primary" />
+              <Users className="w-10 h-10 text-white" />
             </div>
             <h1 className="text-5xl font-anton uppercase mb-6">TONTINES DIGITALES</h1>
             <p className="text-xl text-gray-300 mb-8">

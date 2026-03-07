@@ -89,8 +89,8 @@ const Download = () => {
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               {/* Left Content */}
               <div>
-                <div className="inline-flex items-center gap-2 bg-primary/20 text-primary px-4 py-2 rounded-full mb-6">
-                  <Smartphone className="w-5 h-5" />
+                <div className="inline-flex items-center gap-2 bg-secondary text-black px-4 py-2 rounded-full mb-6">
+                  <Smartphone className="w-5 h-5 text-black" />
                   <span className="font-semibold">Application Mobile</span>
                 </div>
                 <h1 className="text-5xl lg:text-6xl font-anton uppercase mb-6">
@@ -106,7 +106,7 @@ const Download = () => {
                     href="#" 
                     className="bg-white text-black px-8 py-4 rounded-lg font-semibold hover:bg-gray-200 transition-colors inline-flex items-center justify-center gap-3"
                   >
-                    <Apple className="w-6 h-6" />
+                    <Apple className="w-5 h-5 text-black" />
                     <div className="text-left">
                       <div className="text-xs text-gray-600">Télécharger sur</div>
                       <div className="text-sm font-bold">App Store</div>
@@ -187,7 +187,7 @@ const Download = () => {
             {features.map((feature, idx) => (
               <div key={idx} className="border border-gray-800 rounded-xl p-6 hover:border-primary/50 transition-colors">
                 <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4">
-                  <feature.icon className="w-6 h-6 text-primary" />
+                  <feature.icon className="w-6 h-6 text-white" />
                 </div>
                 <h3 className="text-lg font-semibold mb-2">{feature.title}</h3>
                 <p className="text-gray-400 text-sm">{feature.description}</p>

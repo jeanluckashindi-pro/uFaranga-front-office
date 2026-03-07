@@ -193,8 +193,8 @@ const MultiCurrency = () => {
       <section className="py-20 bg-gradient-to-b from-primary/10 to-black">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <div className="inline-flex items-center gap-2 bg-primary/20 text-primary px-4 py-2 rounded-full mb-6">
-              <Globe className="w-5 h-5" />
+            <div className="inline-flex items-center gap-2 bg-secondary text-black px-4 py-2 rounded-full mb-6">
+              <Globe className="w-5 h-5 text-black" />
               <span className="font-semibold">Bureau de Change</span>
             </div>
             <h1 className="text-5xl lg:text-6xl font-anton uppercase mb-6">
@@ -218,7 +218,7 @@ const MultiCurrency = () => {
                   onClick={refreshRates}
                   className="flex items-center gap-2 text-sm text-gray-400 hover:text-primary transition-colors"
                 >
-                  <RefreshCw className="w-4 h-4" />
+                  <RefreshCw className="w-5 h-5 text-black" />
                   <span>Actualiser</span>
                 </button>
               </div>
@@ -442,7 +442,7 @@ const MultiCurrency = () => {
 
               <div className="border border-gray-800 rounded-xl p-6 hover:border-primary/50 transition-colors">
                 <div className="w-14 h-14 rounded-xl bg-primary/20 flex items-center justify-center mb-4">
-                  <Wallet className="w-7 h-7 text-primary" />
+                  <Wallet className="w-7 h-7 text-white" />
                 </div>
                 <h3 className="text-xl font-bold mb-2">Un seul compte</h3>
                 <p className="text-gray-400">Gérez 8+ devises dans un seul portefeuille</p>
@@ -450,7 +450,7 @@ const MultiCurrency = () => {
 
               <div className="border border-gray-800 rounded-xl p-6 hover:border-primary/50 transition-colors">
                 <div className="w-14 h-14 rounded-xl bg-primary/20 flex items-center justify-center mb-4">
-                  <Bell className="w-7 h-7 text-primary" />
+                  <Bell className="w-7 h-7 text-white" />
                 </div>
                 <h3 className="text-xl font-bold mb-2">Alertes de taux</h3>
                 <p className="text-gray-400">Notifications quand le taux est favorable</p>
@@ -458,7 +458,7 @@ const MultiCurrency = () => {
 
               <div className="border border-gray-800 rounded-xl p-6 hover:border-primary/50 transition-colors">
                 <div className="w-14 h-14 rounded-xl bg-primary/20 flex items-center justify-center mb-4">
-                  <BarChart3 className="w-7 h-7 text-primary" />
+                  <BarChart3 className="w-7 h-7 text-white" />
                 </div>
                 <h3 className="text-xl font-bold mb-2">Historique complet</h3>
                 <p className="text-gray-400">Suivez toutes vos conversions</p>

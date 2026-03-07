@@ -108,7 +108,7 @@ const Bills = () => {
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               <div>
                 <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-6">
-                  <Receipt className="w-8 h-8 text-primary" />
+                  <Receipt className="w-8 h-8 text-white" />
                 </div>
                 <h1 className="text-5xl lg:text-6xl font-anton uppercase mb-6">
                   PAIEMENT DE FACTURES
@@ -149,12 +149,12 @@ const Bills = () => {
                     className={`relative bg-gradient-to-br ${service.color} rounded-xl p-6 cursor-pointer hover:scale-105 transition-transform`}
                   >
                     {service.popular && (
-                      <div className="absolute -top-2 -right-2 bg-secondary text-white text-xs px-2 py-1 rounded-full font-semibold">
+                      <div className="absolute -top-2 -right-2 bg-secondary text-black text-xs px-2 py-1 rounded-full font-semibold">
                         Populaire
                       </div>
                     )}
-                    <service.icon className="w-12 h-12 text-white mb-3" />
-                    <h3 className="text-white font-semibold mb-1">{service.name}</h3>
+                    <service.icon className="w-12 h-12 text-black mb-3" />
+                    <h3 className="text-black font-semibold mb-1">{service.name}</h3>
                     <p className="text-white/70 text-sm">{service.provider}</p>
                   </div>
                 ))}
@@ -211,7 +211,7 @@ const Bills = () => {
             {features.map((feature, idx) => (
               <div key={idx} className="text-center">
                 <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-4">
-                  <feature.icon className="w-8 h-8 text-primary" />
+                  <feature.icon className="w-8 h-8 text-white" />
                 </div>
                 <h3 className="text-xl font-semibold mb-2">{feature.title}</h3>
                 <p className="text-gray-400">{feature.description}</p>

@@ -111,7 +111,7 @@ const Support = () => {
                 className="border border-gray-800 p-6 rounded-xl hover:border-primary/50 transition-colors group"
               >
                 <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors">
-                  <category.icon className="w-7 h-7 text-primary" />
+                  <category.icon className="w-7 h-7 text-white" />
                 </div>
                 <h3 className="text-xl font-semibold mb-2">{category.title}</h3>
                 <p className="text-gray-400 mb-4">{category.description}</p>
@@ -169,7 +169,7 @@ const Support = () => {
               className="border border-gray-800 rounded-xl p-6 text-center hover:border-primary/50 transition-colors group"
             >
               <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mx-auto mb-4 group-hover:bg-primary/20 transition-colors">
-                <Phone className="w-7 h-7 text-primary" />
+                <Phone className="w-7 h-7 text-white" />
               </div>
               <h3 className="text-lg font-semibold mb-2">Appelez-nous</h3>
               <p className="text-gray-400 text-sm mb-3">Disponible 24/7</p>
@@ -181,7 +181,7 @@ const Support = () => {
               className="border border-gray-800 rounded-xl p-6 text-center hover:border-primary/50 transition-colors group"
             >
               <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mx-auto mb-4 group-hover:bg-primary/20 transition-colors">
-                <Mail className="w-7 h-7 text-primary" />
+                <Mail className="w-7 h-7 text-white" />
               </div>
               <h3 className="text-lg font-semibold mb-2">Envoyez un email</h3>
               <p className="text-gray-400 text-sm mb-3">Réponse sous 24h</p>
@@ -193,7 +193,7 @@ const Support = () => {
               className="border border-gray-800 rounded-xl p-6 text-center hover:border-primary/50 transition-colors group"
             >
               <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mx-auto mb-4 group-hover:bg-primary/20 transition-colors">
-                <MessageCircle className="w-7 h-7 text-primary" />
+                <MessageCircle className="w-7 h-7 text-white" />
               </div>
               <h3 className="text-lg font-semibold mb-2">Chat en direct</h3>
               <p className="text-gray-400 text-sm mb-3">Réponse immédiate</p>

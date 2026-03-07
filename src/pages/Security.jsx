@@ -76,8 +76,8 @@ const Security = () => {
       <section className="py-20 bg-gradient-to-b from-primary/10 to-black">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <div className="inline-flex items-center gap-2 bg-primary/20 text-primary px-4 py-2 rounded-full mb-6">
-              <Shield className="w-5 h-5" />
+            <div className="inline-flex items-center gap-2 bg-secondary text-black px-4 py-2 rounded-full mb-6">
+              <Shield className="w-5 h-5 text-black" />
               <span className="font-semibold">Sécurité & Conformité</span>
             </div>
             <h1 className="text-5xl lg:text-6xl font-anton uppercase mb-6">
@@ -113,7 +113,7 @@ const Security = () => {
               {securityFeatures.map((feature, index) => (
                 <div key={index} className="border border-gray-800 rounded-xl p-6 hover:border-primary/50 transition-colors">
                   <div className="w-14 h-14 rounded-xl bg-primary/20 flex items-center justify-center mb-4">
-                    <feature.icon className="w-7 h-7 text-primary" />
+                    <feature.icon className="w-7 h-7 text-black" />
                   </div>
                   <h3 className="text-xl font-bold mb-2">{feature.title}</h3>
                   <p className="text-gray-400">{feature.description}</p>
@@ -241,7 +241,7 @@ const Security = () => {
                 href="/support"
                 className="bg-white text-black px-8 py-4 rounded-lg font-semibold hover:bg-gray-200 transition-colors inline-flex items-center justify-center gap-2"
               >
-                <Shield className="w-5 h-5" />
+                <Shield className="w-5 h-5 text-white" />
                 Contactez-nous
               </a>
               <a

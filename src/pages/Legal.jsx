@@ -32,8 +32,8 @@ const Legal = () => {
       <section className="py-20 bg-gradient-to-b from-primary/10 to-black">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <div className="inline-flex items-center gap-2 bg-primary/20 text-primary px-4 py-2 rounded-full mb-6">
-              <Scale className="w-5 h-5" />
+            <div className="inline-flex items-center gap-2 bg-secondary text-black px-4 py-2 rounded-full mb-6">
+              <Scale className="w-5 h-5 text-black" />
               <span className="font-semibold">Informations Légales</span>
             </div>
             <h1 className="text-5xl lg:text-6xl font-anton uppercase mb-6">
@@ -77,7 +77,7 @@ const Legal = () => {
               <div className="border border-gray-800 rounded-xl p-8">
                 <div className="flex items-center gap-3 mb-6">
                   <div className="w-12 h-12 rounded-lg bg-primary/20 flex items-center justify-center">
-                    <FileText className="w-6 h-6 text-primary" />
+                    <FileText className="w-6 h-6 text-black" />
                   </div>
                   <div>
                     <h2 className="text-3xl font-anton uppercase">CONDITIONS D'UTILISATION</h2>
@@ -88,7 +88,7 @@ const Legal = () => {
                 <div className="space-y-6 text-gray-300">
                   <div>
                     <h3 className="text-xl font-bold mb-3 flex items-center gap-2">
-                      <CheckCircle className="w-5 h-5 text-primary" />
+                      <CheckCircle className="w-5 h-5 text-white" />
                       1. Acceptation des conditions
                     </h3>
                     <p className="leading-relaxed">
@@ -99,7 +99,7 @@ const Legal = () => {
 
                   <div>
                     <h3 className="text-xl font-bold mb-3 flex items-center gap-2">
-                      <CheckCircle className="w-5 h-5 text-primary" />
+                      <CheckCircle className="w-5 h-5 text-white" />
                       2. Description du service
                     </h3>
                     <p className="leading-relaxed mb-3">
@@ -127,7 +127,7 @@ const Legal = () => {
 
                   <div>
                     <h3 className="text-xl font-bold mb-3 flex items-center gap-2">
-                      <CheckCircle className="w-5 h-5 text-primary" />
+                      <CheckCircle className="w-5 h-5 text-white" />
                       3. Conditions d'éligibilité
                     </h3>
                     <p className="leading-relaxed">
@@ -138,7 +138,7 @@ const Legal = () => {
 
                   <div>
                     <h3 className="text-xl font-bold mb-3 flex items-center gap-2">
-                      <CheckCircle className="w-5 h-5 text-primary" />
+                      <CheckCircle className="w-5 h-5 text-white" />
                       4. Responsabilités de l'utilisateur
                     </h3>
                     <p className="leading-relaxed mb-3">
@@ -166,7 +166,7 @@ const Legal = () => {
 
                   <div>
                     <h3 className="text-xl font-bold mb-3 flex items-center gap-2">
-                      <CheckCircle className="w-5 h-5 text-primary" />
+                      <CheckCircle className="w-5 h-5 text-white" />
                       5. Frais et tarification
                     </h3>
                     <p className="leading-relaxed">
@@ -177,7 +177,7 @@ const Legal = () => {
 
                   <div>
                     <h3 className="text-xl font-bold mb-3 flex items-center gap-2">
-                      <CheckCircle className="w-5 h-5 text-primary" />
+                      <CheckCircle className="w-5 h-5 text-white" />
                       6. Résiliation
                     </h3>
                     <p className="leading-relaxed">
@@ -321,7 +321,7 @@ const Legal = () => {
               <div className="border border-gray-800 rounded-xl p-8">
                 <div className="flex items-center gap-3 mb-6">
                   <div className="w-12 h-12 rounded-lg bg-primary/20 flex items-center justify-center">
-                    <Cookie className="w-6 h-6 text-primary" />
+                    <Cookie className="w-6 h-6 text-white" />
                   </div>
                   <div>
                     <h2 className="text-3xl font-anton uppercase">POLITIQUE DE COOKIES</h2>
@@ -443,7 +443,7 @@ const Legal = () => {
               <div className="border border-gray-800 rounded-xl p-8">
                 <div className="flex items-center gap-3 mb-6">
                   <div className="w-12 h-12 rounded-lg bg-primary/20 flex items-center justify-center">
-                    <Shield className="w-6 h-6 text-primary" />
+                    <Shield className="w-6 h-6 text-white" />
                   </div>
                   <div>
                     <h2 className="text-3xl font-anton uppercase">LUTTE ANTI-BLANCHIMENT</h2>

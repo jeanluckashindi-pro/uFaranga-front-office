@@ -95,7 +95,7 @@ const Transactions = () => {
               {transactions.map((tx) => (
                 <tr key={tx.id} className="hover:bg-gray-800/50 transition-colors">
                   <td className="px-6 py-4">
-                    <span className="font-mono text-sm text-primary">{tx.id}</span>
+                    <span className="font-mono text-sm text-white">{tx.id}</span>
                   </td>
                   <td className="px-6 py-4 text-sm text-gray-400">{tx.date}</td>
                   <td className="px-6 py-4">

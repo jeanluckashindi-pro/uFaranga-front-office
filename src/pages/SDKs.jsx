@@ -343,8 +343,8 @@ if ($client->webhooks->verify($payload, $signature)) {
       <section className="py-20 bg-gradient-to-b from-primary/10 to-black">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <div className="inline-flex items-center gap-2 bg-primary/20 text-primary px-4 py-2 rounded-full mb-6">
-              <Code className="w-5 h-5" />
+            <div className="inline-flex items-center gap-2 bg-secondary text-black px-4 py-2 rounded-full mb-6">
+              <Code className="w-5 h-5 text-black" />
               <span className="font-semibold">SDKs & Bibliothèques</span>
             </div>
             <h1 className="text-5xl lg:text-6xl font-anton uppercase mb-6">
@@ -366,7 +366,7 @@ if ($client->webhooks->verify($payload, $signature)) {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 border border-gray-700 px-8 py-4 rounded-lg font-semibold hover:border-primary/50 transition-colors"
               >
-                <Github className="w-5 h-5" />
+                <Github className="w-5 h-5 text-black" />
                 GitHub
               </a>
             </div>
@@ -381,7 +381,7 @@ if ($client->webhooks->verify($payload, $signature)) {
             {features.map((feature, idx) => (
               <div key={idx} className="border border-gray-800 rounded-xl p-6 text-center hover:border-primary/50 transition-colors">
                 <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mx-auto mb-4">
-                  <feature.icon className="w-7 h-7 text-primary" />
+                  <feature.icon className="w-7 h-7 text-white" />
                 </div>
                 <h3 className="text-lg font-semibold mb-2">{feature.title}</h3>
                 <p className="text-gray-400 text-sm">{feature.description}</p>
@@ -463,7 +463,7 @@ if ($client->webhooks->verify($payload, $signature)) {
             {/* Installation */}
             <div className="mb-6">
               <h3 className="text-xl font-semibold mb-3 flex items-center gap-2">
-                <Package className="w-5 h-5 text-primary" />
+                <Package className="w-5 h-5 text-white" />
                 Installation
               </h3>
               <div className="relative border border-gray-800 rounded-xl overflow-hidden">
@@ -489,7 +489,7 @@ if ($client->webhooks->verify($payload, $signature)) {
             {/* Initialization */}
             <div className="mb-6">
               <h3 className="text-xl font-semibold mb-3 flex items-center gap-2">
-                <Terminal className="w-5 h-5 text-primary" />
+                <Terminal className="w-5 h-5 text-white" />
                 Initialisation
               </h3>
               <div className="relative border border-gray-800 rounded-xl overflow-hidden">
@@ -515,7 +515,7 @@ if ($client->webhooks->verify($payload, $signature)) {
             {/* Payment Example */}
             <div className="mb-6">
               <h3 className="text-xl font-semibold mb-3 flex items-center gap-2">
-                <Database className="w-5 h-5 text-primary" />
+                <Database className="w-5 h-5 text-white" />
                 Créer un paiement
               </h3>
               <div className="relative border border-gray-800 rounded-xl overflow-hidden">
@@ -541,7 +541,7 @@ if ($client->webhooks->verify($payload, $signature)) {
             {/* Transfer Example */}
             <div className="mb-6">
               <h3 className="text-xl font-semibold mb-3 flex items-center gap-2">
-                <ArrowRight className="w-5 h-5 text-primary" />
+                <ArrowRight className="w-5 h-5 text-white" />
                 Effectuer un transfert
               </h3>
               <div className="relative border border-gray-800 rounded-xl overflow-hidden">
@@ -567,7 +567,7 @@ if ($client->webhooks->verify($payload, $signature)) {
             {/* Webhook Example */}
             <div className="mb-6">
               <h3 className="text-xl font-semibold mb-3 flex items-center gap-2">
-                <Lock className="w-5 h-5 text-primary" />
+                <Lock className="w-5 h-5 text-white" />
                 Gérer les webhooks
               </h3>
               <div className="relative border border-gray-800 rounded-xl overflow-hidden">

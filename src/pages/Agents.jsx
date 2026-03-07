@@ -141,8 +141,8 @@ const Agents = () => {
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               {/* Left Content */}
               <div>
-                <div className="inline-flex items-center gap-2 bg-secondary/20 text-secondary px-4 py-2 rounded-full mb-6">
-                  <Award className="w-5 h-5" />
+                <div className="inline-flex items-center gap-2 bg-secondary text-black px-4 py-2 rounded-full mb-6">
+                  <Award className="w-5 h-5 text-black" />
                   <span className="font-semibold">Programme Agent uFaranga</span>
                 </div>
                 <h1 className="text-5xl lg:text-6xl font-anton uppercase mb-6">
@@ -215,7 +215,7 @@ const Agents = () => {
                   </div>
                   <div className="flex justify-between">
                     <span className="text-gray-400">Volume</span>
-                    <span className="text-white font-semibold">{service.volume}</span>
+                    <span className="text-black font-semibold">{service.volume}</span>
                   </div>
                 </div>
               </div>
@@ -282,7 +282,7 @@ const Agents = () => {
                   <div>
                     <h3 className="font-semibold">{testimonial.name}</h3>
                     <div className="text-sm text-gray-400 flex items-center gap-1">
-                      <MapPin className="w-3 h-3" />
+                      <MapPin className="w-5 h-5 text-white" />
                       {testimonial.location}
                     </div>
                   </div>

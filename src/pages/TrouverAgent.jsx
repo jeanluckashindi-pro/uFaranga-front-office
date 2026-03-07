@@ -55,7 +55,7 @@ const TrouverAgent = () => {
       <Section className="relative z-10">
         <div className="max-w-4xl mx-auto text-center mb-16">
           <div className="inline-flex items-center justify-center w-20 h-20 rounded-full bg-primary/10 mb-6">
-            <MapPin className="w-10 h-10 text-primary" />
+            <MapPin className="w-10 h-10 text-black" />
           </div>
           <h1 className="text-5xl md:text-6xl font-anton uppercase mb-6">Trouver un Agent</h1>
           <p className="text-xl text-gray-300 mb-8">
@@ -123,7 +123,7 @@ const TrouverAgent = () => {
 
                   <div className="flex flex-wrap gap-2 mb-3">
                     {agent.services.map((service, idx) => (
-                      <span key={idx} className="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-xs">
+                      <span key={idx} className="px-3 py-1 bg-secondary/10 border border-secondary/30 rounded-full text-xs text-secondary">
                         {service}
                       </span>
                     ))}
@@ -153,7 +153,7 @@ const TrouverAgent = () => {
         </div>
 
         <div className="text-center mt-8">
-          <button className="text-gray-400 hover:text-white transition-colors">
+          <button className="text-gray-400 hover:text-black transition-colors">
             Charger plus d'agents →
           </button>
         </div>

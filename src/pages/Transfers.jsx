@@ -47,7 +47,7 @@ const Transfers = () => {
         {/* Header */}
         <div className="mb-12 text-center max-w-3xl mx-auto">
           <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-6">
-            <Send className="w-8 h-8 text-primary" />
+            <Send className="w-8 h-8 text-black" />
           </div>
           <h1 className="text-4xl md:text-6xl font-anton uppercase mb-4">Transferts</h1>
           <p className="text-gray-400 text-lg">Envoyez de l'argent gratuitement et instantanément à vos proches.</p>
@@ -187,7 +187,7 @@ const Transfers = () => {
           <GlassCard className="relative z-10 w-full max-w-lg bg-[#121212] border-white/10 p-0 overflow-hidden shadow-2xl shadow-primary/20 animate-in fade-in zoom-in-95 duration-200">
             <div className="p-6 border-b border-white/10 flex justify-between items-center bg-black/40">
               <h3 className="text-xl font-bold text-white flex items-center gap-2">
-                <Send className="w-5 h-5 text-primary" /> Nouveau transfert
+                <Send className="w-5 h-5 text-white" /> Nouveau transfert
               </h3>
               <button onClick={() => { setShowNewTransferModal(false); setSelectedBeneficiary(null); }} className="text-gray-400 hover:text-white">
                 <X className="w-6 h-6" />
@@ -226,7 +226,7 @@ const Transfers = () => {
                 </div>
                 <div className="flex gap-2 mt-3">
                   {[10000, 25000, 50000, 100000].map(amount => (
-                    <button key={amount} className="px-3 py-1.5 rounded-full bg-white/5 text-xs text-gray-400 hover:bg-primary/20 hover:text-primary hover:border-primary/30 border border-white/10 transition-all">
+                    <button key={amount} className="px-3 py-1.5 rounded-full bg-secondary/10 text-xs text-secondary hover:bg-secondary/20 hover:text-secondary hover:border-secondary/50 border border-secondary/30 transition-all">
                       {amount.toLocaleString()}
                     </button>
                   ))}

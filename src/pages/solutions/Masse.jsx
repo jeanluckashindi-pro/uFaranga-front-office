@@ -62,7 +62,7 @@ const Masse = () => {
           <div className="grid lg:grid-cols-2 gap-12 items-center mb-20">
             <div>
               <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-6">
-                <Users className="w-8 h-8 text-primary" />
+                <Users className="w-8 h-8 text-black" />
               </div>
               <h1 className="text-5xl lg:text-6xl font-anton uppercase mb-6">
                 PAIEMENTS EN MASSE
@@ -95,7 +95,7 @@ const Masse = () => {
                 {features.map((feature, idx) => (
                   <div key={idx} className="flex items-start gap-4 bg-white/5 rounded-xl p-4 hover:bg-white/10 transition-colors">
                     <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
-                      <feature.icon className="w-6 h-6 text-primary" />
+                      <feature.icon className="w-6 h-6 text-white" />
                     </div>
                     <div>
                       <h4 className="font-semibold mb-1">{feature.title}</h4>

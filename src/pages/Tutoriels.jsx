@@ -168,8 +168,8 @@ const Tutoriels = () => {
       <section className="py-20 bg-gradient-to-b from-secondary/10 to-black">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <div className="inline-flex items-center gap-2 bg-secondary/20 text-secondary px-4 py-2 rounded-full mb-6">
-              <BookOpen className="w-5 h-5" />
+            <div className="inline-flex items-center gap-2 bg-secondary text-black px-4 py-2 rounded-full mb-6">
+              <BookOpen className="w-5 h-5 text-black" />
               <span className="font-semibold">Tutoriels & Guides</span>
             </div>
             <h1 className="text-5xl lg:text-6xl font-anton uppercase mb-6">
@@ -218,7 +218,7 @@ const Tutoriels = () => {
 
                   <div className="flex items-center gap-4 text-sm text-gray-500 mb-4">
                     <div className="flex items-center gap-1">
-                      <Clock className="w-4 h-4" />
+                      <Clock className="w-5 h-5 text-black" />
                       {tutorial.duration}
                     </div>
                     <div className="flex items-center gap-1">

@@ -125,8 +125,8 @@ const DepotRetrait = () => {
         <div className="max-w-6xl mx-auto mb-20">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <div className="inline-flex items-center gap-2 bg-secondary/20 text-secondary px-4 py-2 rounded-full mb-6">
-                <Award className="w-5 h-5" />
+              <div className="inline-flex items-center gap-2 bg-secondary text-black px-4 py-2 rounded-full mb-6">
+                <Award className="w-5 h-5 text-black" />
                 <span className="font-semibold">Service le plus demandé</span>
               </div>
               <h1 className="text-5xl lg:text-6xl font-anton uppercase mb-6">
@@ -155,7 +155,7 @@ const DepotRetrait = () => {
 
             <GlassCard className="bg-black/40 border-white/10 p-8">
               <h3 className="text-2xl font-bold mb-6 flex items-center gap-3">
-                <Banknote className="w-8 h-8 text-primary" />
+                <Banknote className="w-8 h-8 text-white" />
                 Comment ça marche ?
               </h3>
               <div className="space-y-6">
@@ -181,9 +181,9 @@ const DepotRetrait = () => {
                     </p>
                   </div>
                 </div>
-                <div className="p-4 bg-secondary/10 border border-secondary/20 rounded-xl">
+                <div className="p-4 bg-secondary rounded-xl">
                   <div className="flex items-center gap-2 text-secondary font-bold mb-1">
-                    <Zap className="w-5 h-5" />
+                    <Zap className="w-5 h-5 text-black" />
                     Exemple de revenus
                   </div>
                   <p className="text-sm text-gray-300">
@@ -205,7 +205,7 @@ const DepotRetrait = () => {
             {features.map((feature, i) => (
               <GlassCard key={i} className="bg-black/40 border-white/10 p-6 hover:border-primary/30 transition-all">
                 <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-4">
-                  <feature.icon className="w-7 h-7 text-primary" />
+                  <feature.icon className="w-7 h-7 text-white" />
                 </div>
                 <h3 className="text-lg font-bold mb-2">{feature.title}</h3>
                 <p className="text-sm text-gray-400 mb-3">{feature.description}</p>

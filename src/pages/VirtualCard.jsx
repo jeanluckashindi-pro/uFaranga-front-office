@@ -190,8 +190,8 @@ const VirtualCard = () => {
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               {/* Left Content */}
               <div>
-                <div className="inline-flex items-center gap-2 bg-primary/20 text-primary px-4 py-2 rounded-full mb-6">
-                  <CreditCard className="w-5 h-5" />
+                <div className="inline-flex items-center gap-2 bg-secondary text-black px-4 py-2 rounded-full mb-6">
+                  <CreditCard className="w-5 h-5 text-black" />
                   <span className="font-semibold">Carte Virtuelle</span>
                 </div>
                 <h1 className="text-5xl lg:text-6xl font-anton uppercase mb-6">
@@ -205,7 +205,7 @@ const VirtualCard = () => {
                   {features.map((feature, idx) => (
                     <div key={idx} className="flex items-start gap-3">
                       <div className="w-10 h-10 rounded-lg bg-primary/20 flex items-center justify-center shrink-0">
-                        <feature.icon className="w-5 h-5 text-primary" />
+                        <feature.icon className="w-5 h-5 text-black" />
                       </div>
                       <div>
                         <div className="font-semibold mb-1">{feature.title}</div>
@@ -219,7 +219,7 @@ const VirtualCard = () => {
                   onClick={() => setShowCreateModal(true)}
                   className="bg-white text-black px-8 py-4 rounded-lg font-semibold hover:bg-gray-200 transition-colors inline-flex items-center gap-2"
                 >
-                  <Plus className="w-5 h-5" />
+                  <Plus className="w-5 h-5 text-white" />
                   Créer ma carte virtuelle
                 </button>
               </div>
@@ -305,7 +305,7 @@ const VirtualCard = () => {
                     {/* Card Visual */}
                     <div className={`bg-gradient-to-br ${card.color} p-6`}>
                       <div className="flex justify-between items-start mb-8">
-                        <Wifi className="w-8 h-8 text-white/80 rotate-90" />
+                        <Wifi className="w-8 h-8 text-black/80 rotate-90" />
                         <div className="text-white/80 text-xs font-semibold uppercase">
                           {card.type === 'visa' ? 'VISA' : 'MASTERCARD'}
                         </div>
@@ -402,7 +402,7 @@ const VirtualCard = () => {
               {useCases.map((useCase, idx) => (
                 <div key={idx} className="border border-gray-800 rounded-xl p-8 hover:border-primary/50 transition-colors">
                   <div className="w-14 h-14 rounded-xl bg-primary/20 flex items-center justify-center mb-6">
-                    <useCase.icon className="w-7 h-7 text-primary" />
+                    <useCase.icon className="w-7 h-7 text-white" />
                   </div>
                   <h3 className="text-xl font-bold mb-3">{useCase.title}</h3>
                   <p className="text-gray-400 mb-4">{useCase.description}</p>
@@ -429,7 +429,7 @@ const VirtualCard = () => {
             <div className="space-y-6">
               <div className="flex gap-6 items-start">
                 <div className="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center shrink-0">
-                  <span className="text-2xl font-bold text-primary">1</span>
+                  <span className="text-2xl font-bold text-white">1</span>
                 </div>
                 <div className="flex-1">
                   <h3 className="text-xl font-bold mb-2">Créez votre carte</h3>
@@ -441,7 +441,7 @@ const VirtualCard = () => {
 
               <div className="flex gap-6 items-start">
                 <div className="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center shrink-0">
-                  <span className="text-2xl font-bold text-primary">2</span>
+                  <span className="text-2xl font-bold text-white">2</span>
                 </div>
                 <div className="flex-1">
                   <h3 className="text-xl font-bold mb-2">Rechargez depuis votre compte uFaranga</h3>
@@ -567,7 +567,7 @@ const VirtualCard = () => {
                   <div className="space-y-6 animate-fadeIn">
                     <div className="text-center mb-6">
                       <div className="w-20 h-20 rounded-full bg-primary/20 flex items-center justify-center mx-auto mb-4">
-                        <CreditCard className="w-10 h-10 text-primary" />
+                        <CreditCard className="w-10 h-10 text-white" />
                       </div>
                       <h3 className="text-2xl font-bold mb-2">Nommez votre carte</h3>
                       <p className="text-gray-400">Choisissez un nom pour identifier facilement votre carte</p>
@@ -607,7 +607,7 @@ const VirtualCard = () => {
                   <div className="space-y-6 animate-fadeIn">
                     <div className="text-center mb-6">
                       <div className="w-20 h-20 rounded-full bg-primary/20 flex items-center justify-center mx-auto mb-4">
-                        <Globe className="w-10 h-10 text-primary" />
+                        <Globe className="w-10 h-10 text-white" />
                       </div>
                       <h3 className="text-2xl font-bold mb-2">Type de carte</h3>
                       <p className="text-gray-400">Choisissez le réseau de paiement</p>
@@ -654,7 +654,7 @@ const VirtualCard = () => {
                   <div className="space-y-6 animate-fadeIn">
                     <div className="text-center mb-6">
                       <div className="w-20 h-20 rounded-full bg-primary/20 flex items-center justify-center mx-auto mb-4">
-                        <DollarSign className="w-10 h-10 text-primary" />
+                        <DollarSign className="w-10 h-10 text-white" />
                       </div>
                       <h3 className="text-2xl font-bold mb-2">Devise de la carte</h3>
                       <p className="text-gray-400">Sélectionnez la devise principale</p>
@@ -685,7 +685,7 @@ const VirtualCard = () => {
                             </div>
                           </div>
                           {formData.currency === curr.code && (
-                            <Check className="w-6 h-6 text-primary" />
+                            <Check className="w-6 h-6 text-white" />
                           )}
                         </button>
                       ))}

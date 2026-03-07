@@ -55,7 +55,7 @@ const Account = () => {
             <div className="grid md:grid-cols-3 gap-6">
               <div className="text-center">
                 <div className="w-16 h-16 rounded-full bg-primary/20 flex items-center justify-center mx-auto mb-4">
-                  <span className="text-3xl font-bold text-primary">1</span>
+                  <span className="text-3xl font-bold text-black">1</span>
                 </div>
                 <h3 className="text-xl font-bold text-white mb-2">Téléchargez l'app</h3>
                 <p className="text-gray-400 text-sm">Disponible sur iOS et Android, gratuit et sans publicité.</p>
@@ -64,7 +64,7 @@ const Account = () => {
                 <div className="w-16 h-16 rounded-full bg-secondary/20 flex items-center justify-center mx-auto mb-4">
                   <span className="text-3xl font-bold text-secondary">2</span>
                 </div>
-                <h3 className="text-xl font-bold text-white mb-2">Vérifiez votre identité</h3>
+                <h3 className="text-xl font-bold text-black mb-2">Vérifiez votre identité</h3>
                 <p className="text-gray-400 text-sm">Avec votre numéro de téléphone et une pièce d'identité.</p>
               </div>
               <div className="text-center">
@@ -126,7 +126,7 @@ const Account = () => {
             <div className="grid md:grid-cols-2 gap-8">
               <div className="flex gap-4">
                 <div className="w-12 h-12 rounded-xl bg-primary/20 flex items-center justify-center shrink-0">
-                  <CreditCard className="w-6 h-6 text-primary" />
+                  <CreditCard className="w-6 h-6 text-white" />
                 </div>
                 <div>
                   <h3 className="text-lg font-bold text-white mb-2">Carte Virtuelle Gratuite</h3>
@@ -226,7 +226,7 @@ const Account = () => {
                 <div>
                   <p className="text-gray-400 mb-1">Solde disponible</p>
                   <h1 className="text-4xl md:text-5xl font-anton text-white tracking-wide">
-                    {balance.toLocaleString()} <span className="text-2xl text-primary">FBU</span>
+                    {balance.toLocaleString()} <span className="text-2xl text-white">FBU</span>
                   </h1>
                 </div>
                 <div className="flex gap-3">
@@ -299,7 +299,7 @@ const Account = () => {
           <GlassCard className="relative z-10 w-full max-w-md bg-[#121212] border-white/10 p-0 overflow-hidden shadow-2xl shadow-primary/20 animate-in fade-in zoom-in-95 duration-200">
             <div className="p-6 border-b border-white/10 flex justify-between items-center bg-black/40">
               <h3 className="text-xl font-bold text-white flex items-center gap-2">
-                <Send className="w-5 h-5 text-primary" /> Envoyer de l'argent
+                <Send className="w-5 h-5 text-white" /> Envoyer de l'argent
               </h3>
               <button onClick={() => setShowSendModal(false)} className="text-gray-400 hover:text-white">
                 <X className="w-6 h-6" />
@@ -323,7 +323,7 @@ const Account = () => {
                 </div>
                 <div className="flex gap-2 mt-2">
                   {[5000, 10000, 50000].map(amount => (
-                    <button key={amount} className="px-3 py-1 rounded-full bg-white/5 text-xs text-gray-400 hover:bg-white/10 hover:text-white transition-colors">
+                    <button key={amount} className="px-3 py-1 rounded-full bg-secondary/10 text-xs text-secondary hover:bg-secondary/20 hover:text-secondary transition-colors border border-secondary/30">
                       {amount.toLocaleString()}
                     </button>
                   ))}

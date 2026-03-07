@@ -72,7 +72,7 @@ const Home = () => {
     <div className="bg-black min-h-screen text-white overflow-x-hidden">
 
       {/* --- HERO SECTION --- */}
-      <section className="relative min-h-screen flex items-center overflow-hidden py-20">
+      <section className="relative min-h-screen overflow-x-hidden flex items-center overflow-hidden py-20">
         {/* Animated Background Elements */}
         <div className="absolute inset-0 z-0">
           <div className="absolute top-[-10%] right-[-5%] w-[600px] h-[600px] bg-primary/20 rounded-full blur-[120px] animate-blob mix-blend-screen opacity-50"></div>
@@ -85,9 +85,9 @@ const Home = () => {
             {/* Left Content */}
             <div className="text-left space-y-8 animate-fade-in-up">
               <div className="space-y-4">
-                <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 backdrop-blur-md">
-                  <span className="flex h-2 w-2 rounded-full bg-green-400 animate-pulse"></span>
-                  <span className="text-sm font-medium tracking-wide text-gray-300">uFaranga, your money. Your bank.</span>
+                <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-secondary">
+                  <span className="flex h-2 w-2 rounded-full bg-black animate-pulse"></span>
+                  <span className="text-sm font-medium tracking-wide text-black">uFaranga, your money. Your bank.</span>
                 </div>
                 <h1 className="text-5xl md:text-7xl font-anton leading-[1.1] tracking-tight text-white uppercase">
                   Un seul système,une banque
@@ -97,7 +97,7 @@ const Home = () => {
 
               <p className="text-lg md:text-xl text-gray-400 font-light max-w-xl leading-relaxed">
                 Envoyez et recevez de l'argent avec votre téléphone, <span className="text-white font-medium">sans compte bancaire</span>.
-                Juste avec votre compte Uhuru. <br />
+                Juste avec votre compte uFaranga. <br />
                 <span className="italic text-gray-500 mt-2 block">Rapide, simple et entièrement sécurisé.</span>
               </p>
 
@@ -126,8 +126,8 @@ const Home = () => {
             </div>
 
             {/* Right Visual (Abstract Interface - Integrated System) */}
-            <div className="relative hidden lg:block animate-fade-in-up delay-200 perspective-1000">
-              <div className="relative z-10 transform rotate-y-12 rotate-x-6 transition-transform duration-500 hover:rotate-0">
+            <div className="relative hidden lg:block animate-fade-in-up delay-200 perspective-1000 max-w-full">
+              <div className="relative z-10 transform rotate-y-12 rotate-x-6 transition-transform duration-500 hover:rotate-0 max-w-full overflow-visible">
                 {/* Main Hub Card */}
                 <GlassCard className="w-[380px] h-[550px] border-white/20 shadow-2xl bg-black/60 backdrop-blur-2xl rounded-[3rem] p-6 flex flex-col mx-auto relative z-20 overflow-hidden">
 
@@ -191,12 +191,8 @@ const Home = () => {
                 </GlassCard>
 
                 {/* Connecting Satellites */}
-                <GlassCard className="absolute top-1/4 -left-12 p-3 flex items-center gap-3 animate-bounce shadow-xl border-secondary/30 bg-black/80 z-30">
-                  <div className="w-8 h-8 rounded-full bg-secondary flex items-center justify-center text-black font-bold text-xs"><CheckCircle size={16} /></div>
-                  <div className="text-xs font-bold whitespace-nowrap">Salaire Reçu <br /><span className="text-secondary font-normal">+ 500k</span></div>
-                </GlassCard>
 
-                <GlassCard className="absolute bottom-1/4 -right-12 p-3 flex items-center gap-3 animate-pulse-slow shadow-xl border-primary/30 bg-black/80 z-30">
+                <GlassCard className="absolute bottom-1/4 -right-8 p-3 flex items-center gap-3 animate-pulse-slow shadow-xl border-primary/30 bg-black/80 z-30 max-w-[200px]">
                   <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-white"><Globe size={16} /></div>
                   <div className="text-xs font-bold whitespace-nowrap">Paiement Online <br /><span className="text-gray-400 font-normal">Netflix, Amazon...</span></div>
                 </GlassCard>
@@ -296,7 +292,7 @@ const Home = () => {
       </Section>
 
       {/* --- MISSION SECTION (Premium Bento Grid) --- */}
-      <section className="py-24 bg-black relative">
+      <section className="py-24 bg-black relative overflow-x-hidden">
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center mb-20">
             <h2 className="text-4xl md:text-6xl font-anton uppercase leading-tight mb-6">
@@ -330,7 +326,7 @@ const Home = () => {
                 <div className="w-14 h-14 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center mb-6">
                   <Zap className="w-7 h-7 text-secondary" />
                 </div>
-                <h3 className="text-2xl font-bold text-white mb-3">Instantaneité</h3>
+                <h3 className="text-2xl font-bold text-black mb-3">Instantaneité</h3>
                 <p className="text-gray-400">
                   L'argent voyage à la vitesse d'un SMS. Fini les délais de 3 jours.
                 </p>
@@ -383,7 +379,7 @@ const Home = () => {
       </section>
 
       {/* --- STATS SECTION --- */}
-      <section className="py-20 border-y border-white/5 bg-black">
+      <section className="py-20 border-y overflow-x-hidden border-white/5 bg-black">
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-x divide-white/10">
             {[
@@ -489,7 +485,7 @@ const Home = () => {
       </Section>
 
       {/* --- APP SHOWCASE SECTION (Modern Content Approach) --- */}
-      <section className="py-24 relative overflow-hidden bg-gradient-to-b from-black to-surface-100">
+      <section className="py-24 relative overflow-x-hidden overflow-y-hidden bg-gradient-to-b from-black to-surface-100">
         <div className="container mx-auto px-4 relative z-10">
           <GlassCard className="rounded-[3rem] p-0 overflow-hidden border-white/10 bg-black/40">
             <div className="grid md:grid-cols-2 gap-12 items-center">
@@ -519,7 +515,7 @@ const Home = () => {
                   <Smartphone className="w-8 h-8 text-white" />
                 </div>
                 <h2 className="text-4xl md:text-6xl font-anton uppercase leading-tight">
-                  Votre banque,<br /> <span className="text-primary">partout avec vous.</span>
+                  Votre banque,<br /> <span className="text-white">partout avec vous.</span>
                 </h2>
                 <p className="text-xl text-gray-400 font-light leading-relaxed">
                   Téléchargez uFaranga dès aujourd'hui et rejoignez la révolution financière.

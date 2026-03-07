@@ -23,7 +23,7 @@ const Recharge = () => {
       <Section className="relative z-10">
         <div className="max-w-4xl mx-auto text-center mb-16">
           <div className="inline-flex items-center justify-center w-20 h-20 rounded-full bg-primary/10 mb-6">
-            <Smartphone className="w-10 h-10 text-primary" />
+            <Smartphone className="w-10 h-10 text-black" />
           </div>
           <h1 className="text-5xl md:text-6xl font-anton uppercase mb-6">Recharge Mobile</h1>
           <p className="text-xl text-gray-300 mb-8">

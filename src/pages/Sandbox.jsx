@@ -119,8 +119,8 @@ const Sandbox = () => {
       <section className="py-20 bg-gradient-to-b from-primary/10 to-black">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <div className="inline-flex items-center gap-2 bg-primary/20 text-primary px-4 py-2 rounded-full mb-6">
-              <Terminal className="w-5 h-5" />
+            <div className="inline-flex items-center gap-2 bg-secondary text-black px-4 py-2 rounded-full mb-6">
+              <Terminal className="w-5 h-5 text-black" />
               <span className="font-semibold">Environnement Sandbox</span>
             </div>
             <h1 className="text-5xl lg:text-6xl font-anton uppercase mb-6">
@@ -140,7 +140,7 @@ const Sandbox = () => {
             {features.map((feature, idx) => (
               <div key={idx} className="border border-gray-800 rounded-xl p-6 text-center hover:border-primary/50 transition-colors">
                 <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mx-auto mb-4">
-                  <feature.icon className="w-7 h-7 text-primary" />
+                  <feature.icon className="w-7 h-7 text-black" />
                 </div>
                 <h3 className="text-lg font-semibold mb-2">{feature.title}</h3>
                 <p className="text-gray-400 text-sm">{feature.description}</p>
@@ -160,7 +160,7 @@ const Sandbox = () => {
             
             <div className="border border-gray-800 rounded-xl p-8">
               <div className="flex items-center gap-3 mb-4">
-                <Key className="w-6 h-6 text-primary" />
+                <Key className="w-6 h-6 text-white" />
                 <h3 className="text-xl font-semibold">Clé API Sandbox</h3>
               </div>
               <p className="text-gray-400 mb-6">
@@ -174,7 +174,7 @@ const Sandbox = () => {
                   onClick={() => copyToClipboard(apiKey)}
                   className="px-6 py-3 bg-primary text-white rounded-lg hover:bg-primary/80 transition-colors flex items-center gap-2"
                 >
-                  {copiedKey ? <CheckCircle className="w-5 h-5" /> : <Copy className="w-5 h-5" />}
+                  {copiedKey ? <CheckCircle className="w-5 h-5 text-white" /> : <Copy className="w-5 h-5" />}
                   {copiedKey ? 'Copié!' : 'Copier'}
                 </button>
               </div>
@@ -202,7 +202,7 @@ const Sandbox = () => {
               {testAccounts.map((account, idx) => (
                 <div key={idx} className="border border-gray-800 rounded-xl p-6 hover:border-primary/50 transition-colors">
                   <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4">
-                    <Database className="w-6 h-6 text-primary" />
+                    <Database className="w-6 h-6 text-white" />
                   </div>
                   <h3 className="font-semibold mb-4">{account.type}</h3>
                   <div className="space-y-2 text-sm">
@@ -285,7 +285,7 @@ const Sandbox = () => {
             </div>
 
             {testResult && (
-              <div className="mt-6 p-4 bg-secondary/10 border border-secondary/20 rounded-xl flex items-center gap-3">
+              <div className="mt-6 p-4 bg-secondary rounded-xl flex items-center gap-3">
                 <CheckCircle className="w-6 h-6 text-secondary" />
                 <div>
                   <div className="font-semibold text-secondary">{testResult.name}</div>

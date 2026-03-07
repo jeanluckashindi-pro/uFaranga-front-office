@@ -72,8 +72,8 @@ const Press = () => {
       <section className="py-20 bg-gradient-to-b from-primary/10 to-black">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <div className="inline-flex items-center gap-2 bg-primary/20 text-primary px-4 py-2 rounded-full mb-6">
-              <Newspaper className="w-5 h-5" />
+            <div className="inline-flex items-center gap-2 bg-secondary text-black px-4 py-2 rounded-full mb-6">
+              <Newspaper className="w-5 h-5 text-black" />
               <span className="font-semibold">Espace Presse</span>
             </div>
             <h1 className="text-5xl lg:text-6xl font-anton uppercase mb-6">
@@ -89,7 +89,7 @@ const Press = () => {
             {stats.map((stat, idx) => (
               <div key={idx} className="border border-gray-800 rounded-xl p-6 text-center hover:border-primary/50 transition-colors">
                 <stat.icon className="w-10 h-10 text-primary mx-auto mb-3" />
-                <div className="text-3xl font-anton text-white mb-1">{stat.value}</div>
+                <div className="text-3xl font-anton text-black mb-1">{stat.value}</div>
                 <div className="text-sm text-gray-400">{stat.label}</div>
               </div>
             ))}
@@ -113,10 +113,10 @@ const Press = () => {
                   <div className="flex-1">
                     <div className="flex items-center gap-3 mb-3">
                       <div className="flex items-center gap-2 text-sm text-gray-400">
-                        <Calendar className="w-4 h-4" />
+                        <Calendar className="w-5 h-5 text-white" />
                         {release.date}
                       </div>
-                      <span className="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-semibold">
+                      <span className="px-3 py-1 bg-secondary text-black rounded-full text-xs font-semibold">
                         {release.category}
                       </span>
                     </div>
@@ -152,7 +152,7 @@ const Press = () => {
               >
                 <div className="flex items-center gap-4">
                   <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center">
-                    <item.icon className="w-6 h-6 text-primary" />
+                    <item.icon className="w-6 h-6 text-black" />
                   </div>
                   <div>
                     <p className="font-semibold">{item.name}</p>
@@ -160,7 +160,7 @@ const Press = () => {
                   </div>
                 </div>
                 <button className="p-3 rounded-lg border border-gray-800 hover:border-primary hover:bg-primary/10 transition-colors">
-                  <Download className="w-5 h-5 text-primary" />
+                  <Download className="w-5 h-5 text-white" />
                 </button>
               </div>
             ))}

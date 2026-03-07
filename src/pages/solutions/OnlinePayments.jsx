@@ -47,7 +47,7 @@ const OnlinePayments = () => {
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               <div>
                 <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-6">
-                  <Globe className="w-8 h-8 text-primary" />
+                  <Globe className="w-8 h-8 text-white" />
                 </div>
                 <h1 className="text-5xl lg:text-6xl font-anton uppercase mb-6">
                   PAIEMENTS EN LIGNE
@@ -59,7 +59,7 @@ const OnlinePayments = () => {
                 <div className="space-y-3 mb-8">
                   {features.map((feature, idx) => (
                     <div key={idx} className="flex items-center gap-3">
-                      <feature.icon className="w-5 h-5 text-primary" />
+                      <feature.icon className="w-5 h-5 text-white" />
                       <span className="text-gray-300">{feature.title}</span>
                     </div>
                   ))}

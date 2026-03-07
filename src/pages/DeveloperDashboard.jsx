@@ -198,7 +198,7 @@ const DeveloperDashboard = () => {
               <div className="flex items-center justify-between mb-6">
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 rounded-lg bg-primary/20 flex items-center justify-center">
-                    <Key className="w-5 h-5 text-primary" />
+                    <Key className="w-5 h-5 text-black" />
                   </div>
                   <div>
                     <h2 className="text-xl font-bold">Clés Production</h2>
@@ -226,7 +226,7 @@ const DeveloperDashboard = () => {
                       className="border border-gray-800 px-4 rounded-lg hover:border-primary/50 transition-colors"
                     >
                       {copiedKey === 'prod-public' ? (
-                        <CheckCircle className="w-5 h-5 text-primary" />
+                        <CheckCircle className="w-5 h-5 text-white" />
                       ) : (
                         <Copy className="w-5 h-5 text-gray-400" />
                       )}
@@ -259,7 +259,7 @@ const DeveloperDashboard = () => {
                       className="border border-gray-800 px-4 rounded-lg hover:border-primary/50 transition-colors"
                     >
                       {copiedKey === 'prod-secret' ? (
-                        <CheckCircle className="w-5 h-5 text-primary" />
+                        <CheckCircle className="w-5 h-5 text-white" />
                       ) : (
                         <Copy className="w-5 h-5 text-gray-400" />
                       )}
@@ -282,7 +282,7 @@ const DeveloperDashboard = () => {
                       className="border border-gray-800 px-4 rounded-lg hover:border-primary/50 transition-colors"
                     >
                       {copiedKey === 'prod-webhook' ? (
-                        <CheckCircle className="w-5 h-5 text-primary" />
+                        <CheckCircle className="w-5 h-5 text-white" />
                       ) : (
                         <Copy className="w-5 h-5 text-gray-400" />
                       )}
